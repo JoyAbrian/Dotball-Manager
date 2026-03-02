@@ -1,4 +1,4 @@
-public enum PlayerNationality
+public enum Nationality
 {
     Algeria,
     Argentina,

@@ -4,12 +4,12 @@ using UnityEngine;
 public enum WorkRate { Low, Medium, High }
 public enum PreferredFoot { Right, Left, Both }
 
-[CreateAssetMenu(fileName = "New FC Player", menuName = "Dotball/FC Player Profile")]
+[CreateAssetMenu(fileName = "New Player", menuName = "Dotball/Player Profile")]
 public class PlayerProfile : ScriptableObject
 {
     [Header("--- BIODATA ---")]
     public string playerName;
-    public PlayerNationality nationality;
+    public Nationality nationality;
     public int age;
     public float heightCm;
     public float weightKg;
@@ -19,7 +19,7 @@ public class PlayerProfile : ScriptableObject
     [Range(1, 5)] public int weakFoot;
     [Range(1, 5)] public int skillMoves;
 
-    [Header("--- POSISI BERMAIN ---")]
+    [Header("--- PLAYER POSITION ---")]
     public PlayerPosition mainPosition;
     public PlayerPosition altPosition1 = PlayerPosition.None;
     public PlayerPosition altPosition2 = PlayerPosition.None;
