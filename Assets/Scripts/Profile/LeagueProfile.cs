@@ -6,6 +6,7 @@ public class LeagueProfile : ScriptableObject
 {
     [Header("--- LEAGUE INFORMATION ---")]
     public string leagueName;
+    public Sprite leagueIcon;
     public Nationality country;
     public int tierLevel = 1;
 

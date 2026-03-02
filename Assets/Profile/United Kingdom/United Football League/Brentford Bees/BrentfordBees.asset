@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: BrentfordBees
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: Brentford Bees
+  teamLogo: {fileID: 6195977096556841610, guid: cbae6d4920096c74fb21fefe3ae7d16e, type: 3}
+  abbreviation: BFB
+  stadiumName: Griffin Grounds
+  jerseyColors:
+    home: {r: 0.8901961, g: 0.023529412, b: 0.07450981, a: 0}
+    away: {r: 1, g: 1, b: 1, a: 0}
+    third: {r: 0.10980392, g: 0.10980392, b: 0.10980392, a: 0}
+    goalkeeper: {r: 1, g: 0.84313726, b: 0, a: 0}
+  buildUpPlay: 2
+  defensiveApproach: 1
+  defensiveLineHeight: 65
+  transferBudget: 95000000
+  squadList: []

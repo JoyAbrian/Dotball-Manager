@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: LondonBlues
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: London Blues
+  teamLogo: {fileID: 991433370087991735, guid: 165e42742e0b4db46afdf94bfc51f00f, type: 3}
+  abbreviation: LBL
+  stadiumName: Stamford Grounds
+  jerseyColors:
+    home: {r: 0.011764706, g: 0.27450982, b: 0.5803922, a: 0}
+    away: {r: 1, g: 1, b: 1, a: 0}
+    third: {r: 0.10980392, g: 0.10980392, b: 0.10980392, a: 0}
+    goalkeeper: {r: 1, g: 0.49803922, b: 0, a: 0}
+  buildUpPlay: 1
+  defensiveApproach: 1
+  defensiveLineHeight: 70
+  transferBudget: 300000000
+  squadList: []

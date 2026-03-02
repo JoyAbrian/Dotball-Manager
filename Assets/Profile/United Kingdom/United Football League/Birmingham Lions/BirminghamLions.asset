@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: BirminghamLions
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: Birmingham Lions
+  teamLogo: {fileID: -545850839774450271, guid: b75f6a6d2a393464e8654e28d6b595e6, type: 3}
+  abbreviation: BIL
+  stadiumName: Villa Grounds
+  jerseyColors:
+    home: {r: 0.40392157, g: 0.05490196, b: 0.21176471, a: 0}
+    away: {r: 0.58431375, g: 0.7490196, b: 0.8980392, a: 0}
+    third: {r: 0.10980392, g: 0.10980392, b: 0.10980392, a: 0}
+    goalkeeper: {r: 0, g: 1, b: 0.49803922, a: 0}
+  buildUpPlay: 2
+  defensiveApproach: 2
+  defensiveLineHeight: 45
+  transferBudget: 120000000
+  squadList: []

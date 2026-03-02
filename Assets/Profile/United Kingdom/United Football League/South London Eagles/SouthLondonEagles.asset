@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: SouthLondonEagles
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: 'South London Eagles '
+  teamLogo: {fileID: 4238529941898450064, guid: d4bde16521f937b49880bebf5433c072, type: 3}
+  abbreviation: SLE
+  stadiumName: Selhurst Grounds
+  jerseyColors:
+    home: {r: 0.105882354, g: 0.27058825, b: 0.56078434, a: 0}
+    away: {r: 1, g: 1, b: 1, a: 0}
+    third: {r: 0.76862746, g: 0.07058824, b: 0.18039216, a: 0}
+    goalkeeper: {r: 1, g: 0.84313726, b: 0, a: 0}
+  buildUpPlay: 3
+  defensiveApproach: 2
+  defensiveLineHeight: 50
+  transferBudget: 100000000
+  squadList: []

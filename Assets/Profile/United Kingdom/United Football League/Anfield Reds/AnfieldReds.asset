@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: AnfieldReds
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: Anfield Reds
+  teamLogo: {fileID: -8839398996306411728, guid: bf49472227cfef841a067a852ad087ef, type: 3}
+  abbreviation: AFR
+  stadiumName: Arnfield
+  jerseyColors:
+    home: {r: 0.78431374, g: 0.0627451, b: 0.18039216, a: 0}
+    away: {r: 0.9647059, g: 0.92156863, b: 0.38039216, a: 0}
+    third: {r: 0.17254902, g: 0.17254902, b: 0.17254902, a: 0}
+    goalkeeper: {r: 0, g: 0.6509804, b: 0.3137255, a: 0}
+  buildUpPlay: 1
+  defensiveApproach: 1
+  defensiveLineHeight: 80
+  transferBudget: 220000000
+  squadList: []

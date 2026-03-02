@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: YorkshireWhitesFC
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: Yorkshire Whites FC
+  teamLogo: {fileID: -1228464746270935345, guid: de854724c699eac4982090e2f21cf121, type: 3}
+  abbreviation: YWF
+  stadiumName: Elland Grounds
+  jerseyColors:
+    home: {r: 1, g: 1, b: 1, a: 0}
+    away: {r: 1, g: 0.8666667, b: 0, a: 0}
+    third: {r: 0.11372549, g: 0.25882354, b: 0.5411765, a: 0}
+    goalkeeper: {r: 1, g: 0.078431375, b: 0.5764706, a: 0}
+  buildUpPlay: 2
+  defensiveApproach: 1
+  defensiveLineHeight: 70
+  transferBudget: 110000000
+  squadList: []

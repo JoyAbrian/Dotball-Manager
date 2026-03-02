@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4ec87002112424db2ef4d9f076206a, type: 3}
+  m_Name: LondonGooners
+  m_EditorClassIdentifier: Assembly-CSharp::TeamProfile
+  teamName: London Gooners
+  teamLogo: {fileID: -8927392580688791506, guid: 748f8347ba016864788e011302475628, type: 3}
+  abbreviation: LGN
+  stadiumName: Ashburton Grounds
+  jerseyColors:
+    home: {r: 0.9372549, g: 0.003921569, b: 0.02745098, a: 0}
+    away: {r: 1, g: 1, b: 1, a: 0}
+    third: {r: 0.101960786, g: 0.101960786, b: 0.101960786, a: 0}
+    goalkeeper: {r: 1, g: 0.84313726, b: 0, a: 0}
+  buildUpPlay: 1
+  defensiveApproach: 0
+  defensiveLineHeight: 70
+  transferBudget: 200000000
+  squadList: []
