@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Theodore_Gammon
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Theodore Gammon
+  nationality: 105
+  age: 25
+  heightCm: 187
+  weightKg: 80
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 3
+  altPosition2: 5
+  roles:
+  - role: 2
+    familiarity: 1
+  - role: 4
+    familiarity: 0
+  acceleration: 70
+  sprintSpeed: 75
+  positioning: 35
+  finishing: 28
+  shotPower: 50
+  longShots: 25
+  volleys: 23
+  penalties: 35
+  vision: 58
+  crossing: 60
+  freeKickAccuracy: 38
+  shortPassing: 70
+  longPassing: 65
+  curve: 35
+  agility: 62
+  balance: 60
+  reactions: 74
+  ballControl: 68
+  dribbling: 60
+  composure: 68
+  interceptions: 78
+  headingAccuracy: 76
+  defensiveAwareness: 79
+  standingTackle: 79
+  slidingTackle: 77
+  jumping: 80
+  stamina: 79
+  strength: 82
+  aggression: 75
+  gkDiving: 12
+  gkHandling: 10
+  gkKicking: 13
+  gkPositioning: 8
+  gkReflexes: 14

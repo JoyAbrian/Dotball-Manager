@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Peter_Newton
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Peter Newton
+  nationality: 105
+  age: 24
+  heightCm: 172
+  weightKg: 68
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 11
+  altPosition1: 12
+  altPosition2: 8
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 88
+  sprintSpeed: 86
+  positioning: 80
+  finishing: 75
+  shotPower: 78
+  longShots: 75
+  volleys: 68
+  penalties: 65
+  vision: 82
+  crossing: 80
+  freeKickAccuracy: 70
+  shortPassing: 80
+  longPassing: 75
+  curve: 80
+  agility: 85
+  balance: 82
+  reactions: 80
+  ballControl: 85
+  dribbling: 86
+  composure: 78
+  interceptions: 40
+  headingAccuracy: 35
+  defensiveAwareness: 42
+  standingTackle: 35
+  slidingTackle: 32
+  jumping: 60
+  stamina: 85
+  strength: 60
+  aggression: 65
+  gkDiving: 9
+  gkHandling: 10
+  gkKicking: 11
+  gkPositioning: 8
+  gkReflexes: 9

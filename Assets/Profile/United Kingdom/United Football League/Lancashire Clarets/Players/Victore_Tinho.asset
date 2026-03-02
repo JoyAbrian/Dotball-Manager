@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Victore_Tinho
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Victore Tinho
+  nationality: 23
+  age: 26
+  heightCm: 177
+  weightKg: 70
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 4
+  altPosition1: 2
+  altPosition2: 3
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 78
+  sprintSpeed: 77
+  positioning: 68
+  finishing: 55
+  shotPower: 62
+  longShots: 48
+  volleys: 42
+  penalties: 45
+  vision: 62
+  crossing: 72
+  freeKickAccuracy: 55
+  shortPassing: 70
+  longPassing: 65
+  curve: 65
+  agility: 75
+  balance: 73
+  reactions: 73
+  ballControl: 70
+  dribbling: 68
+  composure: 71
+  interceptions: 65
+  headingAccuracy: 58
+  defensiveAwareness: 68
+  standingTackle: 70
+  slidingTackle: 68
+  jumping: 65
+  stamina: 82
+  strength: 60
+  aggression: 70
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 13
+  gkPositioning: 11
+  gkReflexes: 9

@@ -25,4 +25,29 @@ MonoBehaviour:
   defensiveApproach: 2
   defensiveLineHeight: 45
   transferBudget: 120000000
-  squadList: []
+  squadList:
+  - {fileID: 11400000, guid: 8f8c11f27a369cf4bbfb43e1046b9aed, type: 2}
+  - {fileID: 11400000, guid: c364479519075d442851374fc4b7edff, type: 2}
+  - {fileID: 11400000, guid: e0adcc89d52f545489ef6cd8af9894f0, type: 2}
+  - {fileID: 11400000, guid: e3206e92d4f80874783f5fe5ce0eb014, type: 2}
+  - {fileID: 11400000, guid: 8221cf82c8751a3458d96f6d0b8ce3fa, type: 2}
+  - {fileID: 11400000, guid: 67c65d0c9780fcc43b76a183a9eb64b8, type: 2}
+  - {fileID: 11400000, guid: 2304b5428b9de744bbf20831e9e83ea6, type: 2}
+  - {fileID: 11400000, guid: 912fe650c94c98046aad0ade8554a0d2, type: 2}
+  - {fileID: 11400000, guid: 1edec380feda89c4ca5c8f0e9c67e164, type: 2}
+  - {fileID: 11400000, guid: 21769925c4f563448972171f4483520b, type: 2}
+  - {fileID: 11400000, guid: 8aba6fad205ff4d418a083b9fb7a6c6d, type: 2}
+  - {fileID: 11400000, guid: eb989ac147617cb4c9d4c7df4ff5b0e3, type: 2}
+  - {fileID: 11400000, guid: e0dba771da90fa94c8dc5e40f2337db4, type: 2}
+  - {fileID: 11400000, guid: a47316be80b89c8418515c96107c7a12, type: 2}
+  - {fileID: 11400000, guid: 6d5f7162151293f488df6ec0274959f1, type: 2}
+  - {fileID: 11400000, guid: 298f846104ca96449bdfd35621b8fa78, type: 2}
+  - {fileID: 11400000, guid: 969156cf077e02241959cf7a5d6a4515, type: 2}
+  - {fileID: 11400000, guid: daeb9b1030a69874ba9f5ffff08d1fcf, type: 2}
+  - {fileID: 11400000, guid: aaf0f80a7e0a922468f467b0b8df92d2, type: 2}
+  - {fileID: 11400000, guid: 1d62b8cbe80b00b4e992da98279e7afd, type: 2}
+  - {fileID: 11400000, guid: 9236ace9850c53f4cae035f6777dacb0, type: 2}
+  - {fileID: 11400000, guid: 21b882d1d66e8bb44885e86b2baeee71, type: 2}
+  - {fileID: 11400000, guid: 32ab8c76025311146849a71c08944741, type: 2}
+  - {fileID: 11400000, guid: 4837c289f032cd244a253deac0dfdedf, type: 2}
+  - {fileID: 11400000, guid: 46c241fa99bd81744bfc4afcf20af94f, type: 2}

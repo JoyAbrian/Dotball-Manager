@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Sandy_Bergh
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Sandy Bergh
+  nationality: 100
+  age: 27
+  heightCm: 195
+  weightKg: 94
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 6
+  altPosition1: 7
+  altPosition2: 15
+  roles:
+  - role: 7
+    familiarity: 2
+  - role: 8
+    familiarity: 1
+  acceleration: 68
+  sprintSpeed: 70
+  positioning: 65
+  finishing: 58
+  shotPower: 72
+  longShots: 68
+  volleys: 55
+  penalties: 60
+  vision: 70
+  crossing: 60
+  freeKickAccuracy: 55
+  shortPassing: 78
+  longPassing: 75
+  curve: 60
+  agility: 65
+  balance: 62
+  reactions: 75
+  ballControl: 75
+  dribbling: 70
+  composure: 76
+  interceptions: 78
+  headingAccuracy: 70
+  defensiveAwareness: 77
+  standingTackle: 79
+  slidingTackle: 76
+  jumping: 70
+  stamina: 85
+  strength: 85
+  aggression: 80
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 14
+  gkPositioning: 8
+  gkReflexes: 11

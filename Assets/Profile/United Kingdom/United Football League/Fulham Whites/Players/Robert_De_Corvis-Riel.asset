@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Robert_De_Corvis-Riel
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Robert De Corvis-Riel
+  nationality: 69
+  age: 32
+  heightCm: 175
+  weightKg: 72
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 11
+  altPosition1: 9
+  altPosition2: 14
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  - role: 13
+    familiarity: 0
+  acceleration: 77
+  sprintSpeed: 75
+  positioning: 72
+  finishing: 68
+  shotPower: 72
+  longShots: 65
+  volleys: 60
+  penalties: 68
+  vision: 70
+  crossing: 70
+  freeKickAccuracy: 55
+  shortPassing: 72
+  longPassing: 68
+  curve: 65
+  agility: 78
+  balance: 75
+  reactions: 76
+  ballControl: 75
+  dribbling: 75
+  composure: 75
+  interceptions: 60
+  headingAccuracy: 60
+  defensiveAwareness: 62
+  standingTackle: 60
+  slidingTackle: 55
+  jumping: 70
+  stamina: 85
+  strength: 70
+  aggression: 72
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 10
+  gkPositioning: 11
+  gkReflexes: 13

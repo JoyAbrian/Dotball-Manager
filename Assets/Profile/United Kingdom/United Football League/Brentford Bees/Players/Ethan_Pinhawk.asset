@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Ethan_Pinhawk
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Ethan Pinhawk
+  nationality: 66
+  age: 31
+  heightCm: 194
+  weightKg: 90
+  preferredFoot: 1
+  attackingWorkRate: 0
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 2
+  acceleration: 60
+  sprintSpeed: 65
+  positioning: 25
+  finishing: 20
+  shotPower: 38
+  longShots: 25
+  volleys: 20
+  penalties: 28
+  vision: 40
+  crossing: 35
+  freeKickAccuracy: 30
+  shortPassing: 55
+  longPassing: 50
+  curve: 30
+  agility: 58
+  balance: 55
+  reactions: 75
+  ballControl: 55
+  dribbling: 50
+  composure: 72
+  interceptions: 80
+  headingAccuracy: 85
+  defensiveAwareness: 82
+  standingTackle: 83
+  slidingTackle: 78
+  jumping: 88
+  stamina: 70
+  strength: 92
+  aggression: 85
+  gkDiving: 10
+  gkHandling: 8
+  gkKicking: 12
+  gkPositioning: 14
+  gkReflexes: 9

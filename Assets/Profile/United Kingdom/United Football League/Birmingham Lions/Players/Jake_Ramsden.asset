@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Jake_Ramsden
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Jake Ramsden
+  nationality: 43
+  age: 23
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 7
+  altPosition1: 10
+  altPosition2: 12
+  roles:
+  - role: 8
+    familiarity: 1
+  - role: 9
+    familiarity: 0
+  acceleration: 78
+  sprintSpeed: 76
+  positioning: 72
+  finishing: 70
+  shotPower: 75
+  longShots: 70
+  volleys: 65
+  penalties: 60
+  vision: 75
+  crossing: 70
+  freeKickAccuracy: 60
+  shortPassing: 78
+  longPassing: 72
+  curve: 68
+  agility: 78
+  balance: 75
+  reactions: 77
+  ballControl: 80
+  dribbling: 79
+  composure: 76
+  interceptions: 68
+  headingAccuracy: 60
+  defensiveAwareness: 65
+  standingTackle: 68
+  slidingTackle: 65
+  jumping: 70
+  stamina: 85
+  strength: 70
+  aggression: 75
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

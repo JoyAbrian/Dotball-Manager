@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: William_Borges
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: William Borges
+  nationality: 23
+  age: 37
+  heightCm: 175
+  weightKg: 73
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 5
+  mainPosition: 12
+  altPosition1: 11
+  altPosition2: 8
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  acceleration: 68
+  sprintSpeed: 65
+  positioning: 75
+  finishing: 70
+  shotPower: 78
+  longShots: 75
+  volleys: 70
+  penalties: 78
+  vision: 80
+  crossing: 82
+  freeKickAccuracy: 80
+  shortPassing: 80
+  longPassing: 75
+  curve: 85
+  agility: 75
+  balance: 70
+  reactions: 78
+  ballControl: 85
+  dribbling: 82
+  composure: 82
+  interceptions: 40
+  headingAccuracy: 45
+  defensiveAwareness: 40
+  standingTackle: 35
+  slidingTackle: 30
+  jumping: 60
+  stamina: 65
+  strength: 60
+  aggression: 65
+  gkDiving: 10
+  gkHandling: 10
+  gkKicking: 14
+  gkPositioning: 12
+  gkReflexes: 10

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Ari_Muriqi
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Ari Muriqi
+  nationality: 74
+  age: 27
+  heightCm: 198
+  weightKg: 94
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 40
+  sprintSpeed: 45
+  positioning: 10
+  finishing: 10
+  shotPower: 25
+  longShots: 7
+  volleys: 9
+  penalties: 12
+  vision: 38
+  crossing: 12
+  freeKickAccuracy: 11
+  shortPassing: 30
+  longPassing: 28
+  curve: 9
+  agility: 48
+  balance: 40
+  reactions: 69
+  ballControl: 20
+  dribbling: 16
+  composure: 62
+  interceptions: 18
+  headingAccuracy: 10
+  defensiveAwareness: 18
+  standingTackle: 14
+  slidingTackle: 10
+  jumping: 55
+  stamina: 29
+  strength: 70
+  aggression: 25
+  gkDiving: 70
+  gkHandling: 73
+  gkKicking: 71
+  gkPositioning: 72
+  gkReflexes: 70

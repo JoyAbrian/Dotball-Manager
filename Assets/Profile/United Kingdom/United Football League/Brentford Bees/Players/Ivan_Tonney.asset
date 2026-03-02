@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Ivan_Tonney
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Ivan Tonney
+  nationality: 44
+  age: 28
+  heightCm: 179
+  weightKg: 76
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 13
+  altPosition2: 15
+  roles:
+  - role: 13
+    familiarity: 2
+  - role: 15
+    familiarity: 1
+  acceleration: 75
+  sprintSpeed: 76
+  positioning: 86
+  finishing: 84
+  shotPower: 85
+  longShots: 78
+  volleys: 75
+  penalties: 92
+  vision: 78
+  crossing: 70
+  freeKickAccuracy: 72
+  shortPassing: 78
+  longPassing: 70
+  curve: 70
+  agility: 75
+  balance: 72
+  reactions: 85
+  ballControl: 80
+  dribbling: 75
+  composure: 85
+  interceptions: 35
+  headingAccuracy: 80
+  defensiveAwareness: 40
+  standingTackle: 32
+  slidingTackle: 28
+  jumping: 82
+  stamina: 85
+  strength: 80
+  aggression: 80
+  gkDiving: 9
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 13
+  gkReflexes: 10

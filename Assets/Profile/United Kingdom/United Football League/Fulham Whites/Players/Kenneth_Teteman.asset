@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Kenneth_Teteman
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Kenneth Teteman
+  nationality: 95
+  age: 30
+  heightCm: 179
+  weightKg: 73
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 15
+  roles:
+  - role: 4
+    familiarity: 2
+  - role: 5
+    familiarity: 1
+  acceleration: 76
+  sprintSpeed: 75
+  positioning: 65
+  finishing: 52
+  shotPower: 60
+  longShots: 48
+  volleys: 42
+  penalties: 50
+  vision: 62
+  crossing: 74
+  freeKickAccuracy: 40
+  shortPassing: 70
+  longPassing: 65
+  curve: 68
+  agility: 72
+  balance: 70
+  reactions: 77
+  ballControl: 70
+  dribbling: 68
+  composure: 72
+  interceptions: 75
+  headingAccuracy: 65
+  defensiveAwareness: 76
+  standingTackle: 77
+  slidingTackle: 76
+  jumping: 78
+  stamina: 85
+  strength: 70
+  aggression: 75
+  gkDiving: 10
+  gkHandling: 13
+  gkKicking: 12
+  gkPositioning: 10
+  gkReflexes: 10

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Doug_Luisio
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Doug Luisio
+  nationality: 22
+  age: 26
+  heightCm: 178
+  weightKg: 69
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 6
+  altPosition1: 7
+  altPosition2: 15
+  roles:
+  - role: 7
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 72
+  positioning: 75
+  finishing: 70
+  shotPower: 80
+  longShots: 82
+  volleys: 65
+  penalties: 75
+  vision: 85
+  crossing: 78
+  freeKickAccuracy: 80
+  shortPassing: 85
+  longPassing: 86
+  curve: 82
+  agility: 75
+  balance: 72
+  reactions: 82
+  ballControl: 82
+  dribbling: 80
+  composure: 83
+  interceptions: 83
+  headingAccuracy: 60
+  defensiveAwareness: 82
+  standingTackle: 84
+  slidingTackle: 80
+  jumping: 70
+  stamina: 86
+  strength: 75
+  aggression: 80
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

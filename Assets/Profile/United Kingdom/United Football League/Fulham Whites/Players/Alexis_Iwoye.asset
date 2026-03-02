@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Alexis_Iwoye
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Alexis Iwoye
+  nationality: 98
+  age: 29
+  heightCm: 183
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 9
+  altPosition1: 10
+  altPosition2: 8
+  roles:
+  - role: 8
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 78
+  sprintSpeed: 76
+  positioning: 75
+  finishing: 68
+  shotPower: 75
+  longShots: 70
+  volleys: 65
+  penalties: 65
+  vision: 78
+  crossing: 75
+  freeKickAccuracy: 60
+  shortPassing: 80
+  longPassing: 75
+  curve: 72
+  agility: 82
+  balance: 78
+  reactions: 79
+  ballControl: 80
+  dribbling: 82
+  composure: 78
+  interceptions: 68
+  headingAccuracy: 60
+  defensiveAwareness: 70
+  standingTackle: 70
+  slidingTackle: 65
+  jumping: 70
+  stamina: 86
+  strength: 72
+  aggression: 75
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 10
+  gkPositioning: 13
+  gkReflexes: 12

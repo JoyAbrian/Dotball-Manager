@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Michael_Saladin
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Michael Saladin
+  nationality: 41
+  age: 32
+  heightCm: 175
+  weightKg: 71
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 11
+  altPosition1: 14
+  altPosition2: 15
+  roles:
+  - role: 12
+    familiarity: 2
+  - role: 13
+    familiarity: 1
+  acceleration: 90
+  sprintSpeed: 88
+  positioning: 92
+  finishing: 90
+  shotPower: 87
+  longShots: 84
+  volleys: 80
+  penalties: 88
+  vision: 86
+  crossing: 82
+  freeKickAccuracy: 70
+  shortPassing: 84
+  longPassing: 75
+  curve: 85
+  agility: 92
+  balance: 91
+  reactions: 90
+  ballControl: 90
+  dribbling: 89
+  composure: 90
+  interceptions: 45
+  headingAccuracy: 60
+  defensiveAwareness: 40
+  standingTackle: 40
+  slidingTackle: 38
+  jumping: 70
+  stamina: 88
+  strength: 70
+  aggression: 65
+  gkDiving: 11
+  gkHandling: 14
+  gkKicking: 13
+  gkPositioning: 10
+  gkReflexes: 14

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: David_Bently
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: David Bently
+  nationality: 43
+  age: 31
+  heightCm: 191
+  weightKg: 85
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 1
+  acceleration: 45
+  sprintSpeed: 48
+  positioning: 9
+  finishing: 10
+  shotPower: 25
+  longShots: 12
+  volleys: 10
+  penalties: 18
+  vision: 55
+  crossing: 13
+  freeKickAccuracy: 12
+  shortPassing: 60
+  longPassing: 58
+  curve: 10
+  agility: 50
+  balance: 48
+  reactions: 80
+  ballControl: 30
+  dribbling: 18
+  composure: 68
+  interceptions: 20
+  headingAccuracy: 13
+  defensiveAwareness: 18
+  standingTackle: 15
+  slidingTackle: 14
+  jumping: 65
+  stamina: 28
+  strength: 72
+  aggression: 30
+  gkDiving: 78
+  gkHandling: 79
+  gkKicking: 75
+  gkPositioning: 77
+  gkReflexes: 80

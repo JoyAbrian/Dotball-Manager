@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Clement_Langlet
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Clement Langlet
+  nationality: 47
+  age: 29
+  heightCm: 190
+  weightKg: 82
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 3
+    familiarity: 1
+  - role: 2
+    familiarity: 1
+  acceleration: 60
+  sprintSpeed: 65
+  positioning: 35
+  finishing: 30
+  shotPower: 45
+  longShots: 28
+  volleys: 25
+  penalties: 30
+  vision: 68
+  crossing: 45
+  freeKickAccuracy: 35
+  shortPassing: 75
+  longPassing: 72
+  curve: 40
+  agility: 58
+  balance: 60
+  reactions: 75
+  ballControl: 70
+  dribbling: 65
+  composure: 76
+  interceptions: 79
+  headingAccuracy: 78
+  defensiveAwareness: 79
+  standingTackle: 80
+  slidingTackle: 78
+  jumping: 75
+  stamina: 75
+  strength: 78
+  aggression: 70
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

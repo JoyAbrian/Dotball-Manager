@@ -25,4 +25,31 @@ MonoBehaviour:
   defensiveApproach: 1
   defensiveLineHeight: 65
   transferBudget: 95000000
-  squadList: []
+  squadList:
+  - {fileID: 11400000, guid: ce4ed6b8e1e9b9d468e88f5bc9613d07, type: 2}
+  - {fileID: 11400000, guid: 62e5257026e93a94883a935035e99418, type: 2}
+  - {fileID: 11400000, guid: b02bb8cf089330040aa28f8d1e7ba91a, type: 2}
+  - {fileID: 11400000, guid: 6db36da8857e00543b7ef717d3296804, type: 2}
+  - {fileID: 11400000, guid: 342729025e0e6fe42af568a492196f94, type: 2}
+  - {fileID: 11400000, guid: ad9ecf748701a78418b2ded88fa484e7, type: 2}
+  - {fileID: 11400000, guid: d02e360829d5fcd4b88b573c371a452d, type: 2}
+  - {fileID: 11400000, guid: 33cf4fcc19812e94fb2a404a42fecaa1, type: 2}
+  - {fileID: 11400000, guid: 833a44d9e27c98b4fa296b63702c38e2, type: 2}
+  - {fileID: 11400000, guid: 0b899bdd8fd1a8c4394bcfc5f669cf77, type: 2}
+  - {fileID: 11400000, guid: 5017319251e3aee438ff7d4e394c774e, type: 2}
+  - {fileID: 11400000, guid: acc67f4055bf1ff45b72607f8ab9db6d, type: 2}
+  - {fileID: 11400000, guid: 917a3b350f5cfca48a680235f4c8f39b, type: 2}
+  - {fileID: 11400000, guid: e51da8d4508d375439c026b9d7b5f2e8, type: 2}
+  - {fileID: 11400000, guid: 75460f240fa237041aee2be9c564cf82, type: 2}
+  - {fileID: 11400000, guid: 693a9baa32dd0564e93ed0c821a0fead, type: 2}
+  - {fileID: 11400000, guid: 02d99476140bcb34483b4b73ca06028a, type: 2}
+  - {fileID: 11400000, guid: a862d153e65188142a7565b48217d206, type: 2}
+  - {fileID: 11400000, guid: 8096409f616aaef4681510edf2602e5a, type: 2}
+  - {fileID: 11400000, guid: 0a9f713ae94dfe140a60eefad353ab97, type: 2}
+  - {fileID: 11400000, guid: 5ee5bb8692096cc468da4534cec482f2, type: 2}
+  - {fileID: 11400000, guid: 0a93d1dcca5cc0245a90ed01103663da, type: 2}
+  - {fileID: 11400000, guid: bbbb153796d2a4f48a45b6d7d1191a22, type: 2}
+  - {fileID: 11400000, guid: c65b928e8839be9428d06099fb7cbd75, type: 2}
+  - {fileID: 11400000, guid: 6f6e86abfb7108543ba1f8d1f43c5da2, type: 2}
+  - {fileID: 11400000, guid: 3f2ddb43b1dd92b4e873c13390aa20be, type: 2}
+  - {fileID: 11400000, guid: 15d3c9d50a7ba6040bcbce110fcace94, type: 2}

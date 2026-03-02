@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Jon_McGinnis
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Jon McGinnis
+  nationality: 111
+  age: 29
+  heightCm: 178
+  weightKg: 72
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 7
+  altPosition1: 9
+  altPosition2: 8
+  roles:
+  - role: 8
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 68
+  positioning: 75
+  finishing: 75
+  shotPower: 80
+  longShots: 80
+  volleys: 68
+  penalties: 65
+  vision: 80
+  crossing: 75
+  freeKickAccuracy: 68
+  shortPassing: 84
+  longPassing: 80
+  curve: 70
+  agility: 75
+  balance: 78
+  reactions: 80
+  ballControl: 82
+  dribbling: 78
+  composure: 82
+  interceptions: 78
+  headingAccuracy: 68
+  defensiveAwareness: 79
+  standingTackle: 80
+  slidingTackle: 75
+  jumping: 70
+  stamina: 90
+  strength: 80
+  aggression: 88
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

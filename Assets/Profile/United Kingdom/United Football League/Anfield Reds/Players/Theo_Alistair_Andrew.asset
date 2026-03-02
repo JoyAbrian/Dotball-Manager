@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Theo_Alistair_Andrew
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Theo Alistair Andrew
+  nationality: 43
+  age: 26
+  heightCm: 180
+  weightKg: 72
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 7
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  - role: 5
+    familiarity: 1
+  acceleration: 78
+  sprintSpeed: 79
+  positioning: 80
+  finishing: 70
+  shotPower: 88
+  longShots: 86
+  volleys: 68
+  penalties: 78
+  vision: 92
+  crossing: 94
+  freeKickAccuracy: 89
+  shortPassing: 88
+  longPassing: 93
+  curve: 90
+  agility: 79
+  balance: 75
+  reactions: 87
+  ballControl: 85
+  dribbling: 80
+  composure: 86
+  interceptions: 72
+  headingAccuracy: 60
+  defensiveAwareness: 74
+  standingTackle: 78
+  slidingTackle: 70
+  jumping: 69
+  stamina: 87
+  strength: 70
+  aggression: 75
+  gkDiving: 14
+  gkHandling: 13
+  gkKicking: 14
+  gkPositioning: 9
+  gkReflexes: 10

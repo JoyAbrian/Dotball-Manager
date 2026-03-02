@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Daniel_Randall
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Daniel Randall
+  nationality: 65
+  age: 38
+  heightCm: 188
+  weightKg: 82
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 0
+  acceleration: 35
+  sprintSpeed: 38
+  positioning: 10
+  finishing: 10
+  shotPower: 20
+  longShots: 10
+  volleys: 10
+  penalties: 12
+  vision: 40
+  crossing: 10
+  freeKickAccuracy: 10
+  shortPassing: 45
+  longPassing: 40
+  curve: 10
+  agility: 40
+  balance: 38
+  reactions: 70
+  ballControl: 20
+  dribbling: 10
+  composure: 65
+  interceptions: 18
+  headingAccuracy: 15
+  defensiveAwareness: 12
+  standingTackle: 10
+  slidingTackle: 8
+  jumping: 60
+  stamina: 30
+  strength: 70
+  aggression: 25
+  gkDiving: 70
+  gkHandling: 68
+  gkKicking: 65
+  gkPositioning: 68
+  gkReflexes: 72

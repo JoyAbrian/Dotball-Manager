@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: David_Newton
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: David Newton
+  nationality: 136
+  age: 26
+  heightCm: 187
+  weightKg: 81
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 12
+  altPosition2: 15
+  roles:
+  - role: 13
+    familiarity: 2
+  - role: 15
+    familiarity: 1
+  acceleration: 87
+  sprintSpeed: 90
+  positioning: 85
+  finishing: 82
+  shotPower: 89
+  longShots: 78
+  volleys: 70
+  penalties: 78
+  vision: 75
+  crossing: 65
+  freeKickAccuracy: 60
+  shortPassing: 75
+  longPassing: 68
+  curve: 70
+  agility: 75
+  balance: 70
+  reactions: 85
+  ballControl: 80
+  dribbling: 78
+  composure: 80
+  interceptions: 40
+  headingAccuracy: 85
+  defensiveAwareness: 45
+  standingTackle: 35
+  slidingTackle: 30
+  jumping: 88
+  stamina: 88
+  strength: 87
+  aggression: 85
+  gkDiving: 10
+  gkHandling: 9
+  gkKicking: 12
+  gkPositioning: 14
+  gkReflexes: 15

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Carl_Keen
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Carl Keen
+  nationality: 62
+  age: 27
+  heightCm: 188
+  weightKg: 84
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 1
+  acceleration: 45
+  sprintSpeed: 40
+  positioning: 10
+  finishing: 10
+  shotPower: 15
+  longShots: 10
+  volleys: 8
+  penalties: 12
+  vision: 40
+  crossing: 12
+  freeKickAccuracy: 10
+  shortPassing: 30
+  longPassing: 35
+  curve: 10
+  agility: 40
+  balance: 38
+  reactions: 75
+  ballControl: 20
+  dribbling: 15
+  composure: 60
+  interceptions: 20
+  headingAccuracy: 10
+  defensiveAwareness: 10
+  standingTackle: 10
+  slidingTackle: 8
+  jumping: 60
+  stamina: 30
+  strength: 65
+  aggression: 20
+  gkDiving: 80
+  gkHandling: 78
+  gkKicking: 75
+  gkPositioning: 79
+  gkReflexes: 82

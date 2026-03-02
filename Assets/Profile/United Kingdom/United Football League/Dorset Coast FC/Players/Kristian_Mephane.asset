@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Kristian_Mephane
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Kristian Mephane
+  nationality: 68
+  age: 27
+  heightCm: 192
+  weightKg: 82
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 1
+  acceleration: 60
+  sprintSpeed: 65
+  positioning: 28
+  finishing: 22
+  shotPower: 42
+  longShots: 28
+  volleys: 20
+  penalties: 32
+  vision: 52
+  crossing: 22
+  freeKickAccuracy: 28
+  shortPassing: 65
+  longPassing: 62
+  curve: 32
+  agility: 55
+  balance: 53
+  reactions: 73
+  ballControl: 62
+  dribbling: 58
+  composure: 70
+  interceptions: 79
+  headingAccuracy: 83
+  defensiveAwareness: 81
+  standingTackle: 82
+  slidingTackle: 79
+  jumping: 85
+  stamina: 72
+  strength: 85
+  aggression: 75
+  gkDiving: 13
+  gkHandling: 11
+  gkKicking: 10
+  gkPositioning: 12
+  gkReflexes: 14

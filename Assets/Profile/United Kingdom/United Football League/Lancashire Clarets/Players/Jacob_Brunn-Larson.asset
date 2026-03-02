@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Jacob_Brunn-Larson
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Jacob Brunn-Larson
+  nationality: 40
+  age: 26
+  heightCm: 173
+  weightKg: 66
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 12
+  altPosition1: 11
+  altPosition2: 8
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 80
+  sprintSpeed: 79
+  positioning: 70
+  finishing: 68
+  shotPower: 70
+  longShots: 65
+  volleys: 60
+  penalties: 65
+  vision: 72
+  crossing: 70
+  freeKickAccuracy: 60
+  shortPassing: 72
+  longPassing: 68
+  curve: 70
+  agility: 80
+  balance: 78
+  reactions: 75
+  ballControl: 75
+  dribbling: 78
+  composure: 74
+  interceptions: 35
+  headingAccuracy: 45
+  defensiveAwareness: 38
+  standingTackle: 30
+  slidingTackle: 25
+  jumping: 55
+  stamina: 78
+  strength: 55
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 11
+  gkPositioning: 9
+  gkReflexes: 13

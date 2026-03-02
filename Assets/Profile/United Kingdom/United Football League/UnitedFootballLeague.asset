@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LeagueProfile
   leagueName: United Football League
   leagueIcon: {fileID: -5420701913756772853, guid: 019223df8ebc19b44889d12df303710a, type: 3}
-  country: 57
+  country: 43
   tierLevel: 1
   promotionSpots: 0
   relegationSpots: 3

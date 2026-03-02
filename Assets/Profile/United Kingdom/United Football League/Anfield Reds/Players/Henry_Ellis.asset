@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Henry_Ellis
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Henry Ellis
+  nationality: 43
+  age: 22
+  heightCm: 170
+  weightKg: 64
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 9
+  altPosition1: 8
+  altPosition2: 7
+  roles:
+  - role: 9
+    familiarity: 1
+  - role: 10
+    familiarity: 1
+  acceleration: 76
+  sprintSpeed: 75
+  positioning: 78
+  finishing: 72
+  shotPower: 78
+  longShots: 75
+  volleys: 70
+  penalties: 70
+  vision: 85
+  crossing: 82
+  freeKickAccuracy: 70
+  shortPassing: 84
+  longPassing: 80
+  curve: 80
+  agility: 85
+  balance: 83
+  reactions: 80
+  ballControl: 86
+  dribbling: 85
+  composure: 82
+  interceptions: 60
+  headingAccuracy: 45
+  defensiveAwareness: 55
+  standingTackle: 60
+  slidingTackle: 50
+  jumping: 60
+  stamina: 80
+  strength: 50
+  aggression: 65
+  gkDiving: 7
+  gkHandling: 13
+  gkKicking: 10
+  gkPositioning: 14
+  gkReflexes: 8

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Marco_Travetti
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Marco Travetti
+  nationality: 65
+  age: 26
+  heightCm: 191
+  weightKg: 81
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 1
+    familiarity: 1
+  acceleration: 45
+  sprintSpeed: 48
+  positioning: 12
+  finishing: 10
+  shotPower: 25
+  longShots: 13
+  volleys: 10
+  penalties: 15
+  vision: 55
+  crossing: 10
+  freeKickAccuracy: 12
+  shortPassing: 58
+  longPassing: 56
+  curve: 10
+  agility: 55
+  balance: 52
+  reactions: 79
+  ballControl: 30
+  dribbling: 18
+  composure: 70
+  interceptions: 22
+  headingAccuracy: 20
+  defensiveAwareness: 18
+  standingTackle: 15
+  slidingTackle: 12
+  jumping: 68
+  stamina: 40
+  strength: 70
+  aggression: 32
+  gkDiving: 78
+  gkHandling: 77
+  gkKicking: 79
+  gkPositioning: 77
+  gkReflexes: 80

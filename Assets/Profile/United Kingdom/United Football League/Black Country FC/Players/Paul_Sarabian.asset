@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Paul_Sarabian
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Paul Sarabian
+  nationality: 120
+  age: 32
+  heightCm: 172
+  weightKg: 70
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 8
+  altPosition1: 11
+  altPosition2: 7
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 68
+  positioning: 80
+  finishing: 75
+  shotPower: 80
+  longShots: 80
+  volleys: 75
+  penalties: 82
+  vision: 85
+  crossing: 82
+  freeKickAccuracy: 80
+  shortPassing: 85
+  longPassing: 80
+  curve: 80
+  agility: 75
+  balance: 72
+  reactions: 80
+  ballControl: 82
+  dribbling: 78
+  composure: 82
+  interceptions: 50
+  headingAccuracy: 40
+  defensiveAwareness: 45
+  standingTackle: 42
+  slidingTackle: 40
+  jumping: 55
+  stamina: 70
+  strength: 60
+  aggression: 65
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 9
+  gkReflexes: 10
