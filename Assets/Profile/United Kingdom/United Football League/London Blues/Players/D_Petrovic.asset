@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: D_Petrovic
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: D. Petrovic
+  nationality: 118
+  age: 25
+  heightCm: 194
+  weightKg: 90
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 30
+  sprintSpeed: 35
+  positioning: 12
+  finishing: 9
+  shotPower: 18
+  longShots: 9
+  volleys: 8
+  penalties: 9
+  vision: 38
+  crossing: 9
+  freeKickAccuracy: 9
+  shortPassing: 32
+  longPassing: 28
+  curve: 9
+  agility: 42
+  balance: 38
+  reactions: 80
+  ballControl: 28
+  dribbling: 9
+  composure: 78
+  interceptions: 14
+  headingAccuracy: 9
+  defensiveAwareness: 11
+  standingTackle: 14
+  slidingTackle: 9
+  jumping: 68
+  stamina: 32
+  strength: 72
+  aggression: 28
+  gkDiving: 83
+  gkHandling: 84
+  gkKicking: 81
+  gkPositioning: 82
+  gkReflexes: 85

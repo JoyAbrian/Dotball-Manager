@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: D_Scarlet
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: D. Scarlet
+  nationality: 45
+  age: 20
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 13
+    familiarity: 2
+  acceleration: 78
+  sprintSpeed: 80
+  positioning: 75
+  finishing: 70
+  shotPower: 75
+  longShots: 65
+  volleys: 68
+  penalties: 70
+  vision: 70
+  crossing: 60
+  freeKickAccuracy: 55
+  shortPassing: 70
+  longPassing: 60
+  curve: 60
+  agility: 75
+  balance: 72
+  reactions: 75
+  ballControl: 75
+  dribbling: 72
+  composure: 70
+  interceptions: 30
+  headingAccuracy: 68
+  defensiveAwareness: 35
+  standingTackle: 28
+  slidingTackle: 25
+  jumping: 72
+  stamina: 80
+  strength: 70
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 13
+  gkReflexes: 14

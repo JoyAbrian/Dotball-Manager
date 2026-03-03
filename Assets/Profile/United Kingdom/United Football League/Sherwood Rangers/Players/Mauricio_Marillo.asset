@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Mauricio_Marillo
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Mauricio Marillo
+  nationality: 23
+  age: 22
+  heightCm: 188
+  weightKg: 80
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 3
+  altPosition2: 15
+  roles:
+  - role: 3
+    familiarity: 2
+  - role: 2
+    familiarity: 1
+  acceleration: 72
+  sprintSpeed: 76
+  positioning: 40
+  finishing: 30
+  shotPower: 50
+  longShots: 35
+  volleys: 25
+  penalties: 40
+  vision: 60
+  crossing: 45
+  freeKickAccuracy: 30
+  shortPassing: 75
+  longPassing: 72
+  curve: 40
+  agility: 65
+  balance: 62
+  reactions: 78
+  ballControl: 73
+  dribbling: 68
+  composure: 75
+  interceptions: 82
+  headingAccuracy: 78
+  defensiveAwareness: 84
+  standingTackle: 85
+  slidingTackle: 82
+  jumping: 80
+  stamina: 78
+  strength: 83
+  aggression: 79
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 14
+  gkPositioning: 8
+  gkReflexes: 13

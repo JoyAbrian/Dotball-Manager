@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Joan_Virginia
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Joan Virginia
+  nationality: 110
+  age: 24
+  heightCm: 191
+  weightKg: 82
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 48
+  sprintSpeed: 50
+  positioning: 12
+  finishing: 8
+  shotPower: 12
+  longShots: 7
+  volleys: 8
+  penalties: 15
+  vision: 45
+  crossing: 10
+  freeKickAccuracy: 9
+  shortPassing: 40
+  longPassing: 42
+  curve: 10
+  agility: 45
+  balance: 40
+  reactions: 75
+  ballControl: 20
+  dribbling: 12
+  composure: 60
+  interceptions: 15
+  headingAccuracy: 10
+  defensiveAwareness: 18
+  standingTackle: 12
+  slidingTackle: 10
+  jumping: 65
+  stamina: 40
+  strength: 70
+  aggression: 25
+  gkDiving: 78
+  gkHandling: 76
+  gkKicking: 75
+  gkPositioning: 77
+  gkReflexes: 79

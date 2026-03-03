@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Jar_Branthwait
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Jar Branthwait
+  nationality: 45
+  age: 22
+  heightCm: 195
+  weightKg: 87
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 3
+    familiarity: 2
+  - role: 2
+    familiarity: 1
+  acceleration: 68
+  sprintSpeed: 72
+  positioning: 45
+  finishing: 30
+  shotPower: 60
+  longShots: 35
+  volleys: 30
+  penalties: 45
+  vision: 60
+  crossing: 40
+  freeKickAccuracy: 35
+  shortPassing: 72
+  longPassing: 75
+  curve: 40
+  agility: 55
+  balance: 50
+  reactions: 75
+  ballControl: 68
+  dribbling: 60
+  composure: 75
+  interceptions: 80
+  headingAccuracy: 85
+  defensiveAwareness: 82
+  standingTackle: 83
+  slidingTackle: 80
+  jumping: 85
+  stamina: 75
+  strength: 88
+  aggression: 78
+  gkDiving: 9
+  gkHandling: 10
+  gkKicking: 13
+  gkPositioning: 14
+  gkReflexes: 8

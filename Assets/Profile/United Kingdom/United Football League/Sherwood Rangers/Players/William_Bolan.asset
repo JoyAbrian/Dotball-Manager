@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: William_Bolan
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: William Bolan
+  nationality: 68
+  age: 34
+  heightCm: 195
+  weightKg: 86
+  preferredFoot: 0
+  attackingWorkRate: 0
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 2
+  acceleration: 55
+  sprintSpeed: 60
+  positioning: 35
+  finishing: 30
+  shotPower: 55
+  longShots: 30
+  volleys: 28
+  penalties: 38
+  vision: 45
+  crossing: 30
+  freeKickAccuracy: 25
+  shortPassing: 65
+  longPassing: 60
+  curve: 30
+  agility: 50
+  balance: 50
+  reactions: 75
+  ballControl: 60
+  dribbling: 55
+  composure: 76
+  interceptions: 78
+  headingAccuracy: 84
+  defensiveAwareness: 82
+  standingTackle: 80
+  slidingTackle: 78
+  jumping: 75
+  stamina: 68
+  strength: 90
+  aggression: 85
+  gkDiving: 9
+  gkHandling: 10
+  gkKicking: 12
+  gkPositioning: 7
+  gkReflexes: 11

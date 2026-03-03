@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Arnauld_Danjuman
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Arnauld Danjuman
+  nationality: 96
+  age: 27
+  heightCm: 178
+  weightKg: 74
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 12
+  altPosition1: 14
+  altPosition2: 10
+  roles:
+  - role: 12
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 85
+  sprintSpeed: 83
+  positioning: 80
+  finishing: 78
+  shotPower: 82
+  longShots: 75
+  volleys: 70
+  penalties: 75
+  vision: 75
+  crossing: 70
+  freeKickAccuracy: 65
+  shortPassing: 75
+  longPassing: 70
+  curve: 75
+  agility: 85
+  balance: 82
+  reactions: 80
+  ballControl: 83
+  dribbling: 84
+  composure: 78
+  interceptions: 35
+  headingAccuracy: 55
+  defensiveAwareness: 30
+  standingTackle: 28
+  slidingTackle: 25
+  jumping: 68
+  stamina: 80
+  strength: 65
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 13
+  gkKicking: 14
+  gkPositioning: 9
+  gkReflexes: 15

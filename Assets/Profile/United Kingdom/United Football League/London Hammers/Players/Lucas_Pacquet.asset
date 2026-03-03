@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Lucas_Pacquet
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Lucas Pacquet
+  nationality: 23
+  age: 26
+  heightCm: 180
+  weightKg: 72
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 5
+  mainPosition: 8
+  altPosition1: 7
+  altPosition2: 10
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 8
+    familiarity: 1
+  - role: 12
+    familiarity: 0
+  acceleration: 76
+  sprintSpeed: 74
+  positioning: 81
+  finishing: 78
+  shotPower: 82
+  longShots: 79
+  volleys: 77
+  penalties: 75
+  vision: 87
+  crossing: 82
+  freeKickAccuracy: 70
+  shortPassing: 86
+  longPassing: 85
+  curve: 84
+  agility: 85
+  balance: 82
+  reactions: 83
+  ballControl: 88
+  dribbling: 87
+  composure: 85
+  interceptions: 65
+  headingAccuracy: 55
+  defensiveAwareness: 60
+  standingTackle: 68
+  slidingTackle: 60
+  jumping: 68
+  stamina: 88
+  strength: 72
+  aggression: 70
+  gkDiving: 9
+  gkHandling: 13
+  gkKicking: 12
+  gkPositioning: 14
+  gkReflexes: 10

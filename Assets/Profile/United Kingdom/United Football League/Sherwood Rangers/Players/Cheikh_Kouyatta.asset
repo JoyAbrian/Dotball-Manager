@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Cheikh_Kouyatta
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Cheikh Kouyatta
+  nationality: 117
+  age: 35
+  heightCm: 189
+  weightKg: 82
+  preferredFoot: 0
+  attackingWorkRate: 0
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 6
+  altPosition1: 7
+  altPosition2: 1
+  roles:
+  - role: 7
+    familiarity: 2
+  acceleration: 55
+  sprintSpeed: 58
+  positioning: 50
+  finishing: 40
+  shotPower: 60
+  longShots: 50
+  volleys: 40
+  penalties: 55
+  vision: 60
+  crossing: 55
+  freeKickAccuracy: 45
+  shortPassing: 70
+  longPassing: 68
+  curve: 50
+  agility: 55
+  balance: 50
+  reactions: 68
+  ballControl: 65
+  dribbling: 60
+  composure: 70
+  interceptions: 75
+  headingAccuracy: 78
+  defensiveAwareness: 76
+  standingTackle: 78
+  slidingTackle: 75
+  jumping: 70
+  stamina: 65
+  strength: 80
+  aggression: 80
+  gkDiving: 9
+  gkHandling: 10
+  gkKicking: 12
+  gkPositioning: 7
+  gkReflexes: 11

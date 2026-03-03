@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Nathen_Bishopp
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Nathen Bishopp
+  nationality: 45
+  age: 25
+  heightCm: 185
+  weightKg: 79
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 45
+  sprintSpeed: 48
+  positioning: 9
+  finishing: 10
+  shotPower: 28
+  longShots: 9
+  volleys: 8
+  penalties: 12
+  vision: 38
+  crossing: 10
+  freeKickAccuracy: 12
+  shortPassing: 32
+  longPassing: 36
+  curve: 9
+  agility: 52
+  balance: 45
+  reactions: 67
+  ballControl: 22
+  dribbling: 9
+  composure: 65
+  interceptions: 14
+  headingAccuracy: 10
+  defensiveAwareness: 9
+  standingTackle: 9
+  slidingTackle: 9
+  jumping: 58
+  stamina: 30
+  strength: 62
+  aggression: 25
+  gkDiving: 69
+  gkHandling: 68
+  gkKicking: 66
+  gkPositioning: 68
+  gkReflexes: 70

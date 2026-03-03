@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Lucas_Fabian
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Lucas Fabian
+  nationality: 109
+  age: 39
+  heightCm: 190
+  weightKg: 84
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 40
+  sprintSpeed: 38
+  positioning: 10
+  finishing: 10
+  shotPower: 20
+  longShots: 10
+  volleys: 10
+  penalties: 10
+  vision: 40
+  crossing: 10
+  freeKickAccuracy: 10
+  shortPassing: 30
+  longPassing: 30
+  curve: 10
+  agility: 50
+  balance: 48
+  reactions: 80
+  ballControl: 25
+  dribbling: 20
+  composure: 55
+  interceptions: 15
+  headingAccuracy: 10
+  defensiveAwareness: 15
+  standingTackle: 10
+  slidingTackle: 10
+  jumping: 65
+  stamina: 30
+  strength: 70
+  aggression: 25
+  gkDiving: 78
+  gkHandling: 79
+  gkKicking: 76
+  gkPositioning: 80
+  gkReflexes: 81

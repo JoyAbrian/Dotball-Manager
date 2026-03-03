@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Joren_Pikford
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Joren Pikford
+  nationality: 45
+  age: 30
+  heightCm: 185
+  weightKg: 77
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  - role: 1
+    familiarity: 1
+  acceleration: 52
+  sprintSpeed: 55
+  positioning: 15
+  finishing: 10
+  shotPower: 15
+  longShots: 10
+  volleys: 11
+  penalties: 20
+  vision: 60
+  crossing: 13
+  freeKickAccuracy: 14
+  shortPassing: 48
+  longPassing: 50
+  curve: 12
+  agility: 55
+  balance: 50
+  reactions: 85
+  ballControl: 25
+  dribbling: 15
+  composure: 70
+  interceptions: 20
+  headingAccuracy: 12
+  defensiveAwareness: 20
+  standingTackle: 15
+  slidingTackle: 13
+  jumping: 70
+  stamina: 45
+  strength: 72
+  aggression: 30
+  gkDiving: 88
+  gkHandling: 84
+  gkKicking: 82
+  gkPositioning: 85
+  gkReflexes: 87

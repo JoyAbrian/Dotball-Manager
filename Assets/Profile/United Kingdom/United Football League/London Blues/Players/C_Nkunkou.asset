@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: C_Nkunkou
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: C. Nkunkou
+  nationality: 49
+  age: 27
+  heightCm: 175
+  weightKg: 73
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 5
+  mainPosition: 13
+  altPosition1: 8
+  altPosition2: 14
+  roles:
+  - role: 14
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  - role: 13
+    familiarity: 1
+  acceleration: 87
+  sprintSpeed: 85
+  positioning: 88
+  finishing: 86
+  shotPower: 85
+  longShots: 82
+  volleys: 80
+  penalties: 82
+  vision: 86
+  crossing: 78
+  freeKickAccuracy: 75
+  shortPassing: 85
+  longPassing: 80
+  curve: 80
+  agility: 88
+  balance: 85
+  reactions: 87
+  ballControl: 88
+  dribbling: 87
+  composure: 86
+  interceptions: 50
+  headingAccuracy: 60
+  defensiveAwareness: 45
+  standingTackle: 38
+  slidingTackle: 30
+  jumping: 70
+  stamina: 85
+  strength: 70
+  aggression: 70
+  gkDiving: 9
+  gkHandling: 12
+  gkKicking: 10
+  gkPositioning: 13
+  gkReflexes: 11

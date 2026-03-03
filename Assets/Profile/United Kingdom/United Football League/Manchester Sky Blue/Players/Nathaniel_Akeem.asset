@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Nathaniel_Akeem
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Nathaniel Akeem
+  nationality: 96
+  age: 30
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 3
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 1
+  - role: 4
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 72
+  positioning: 55
+  finishing: 40
+  shotPower: 60
+  longShots: 35
+  volleys: 30
+  penalties: 45
+  vision: 60
+  crossing: 60
+  freeKickAccuracy: 35
+  shortPassing: 75
+  longPassing: 70
+  curve: 30
+  agility: 70
+  balance: 72
+  reactions: 80
+  ballControl: 75
+  dribbling: 70
+  composure: 82
+  interceptions: 82
+  headingAccuracy: 78
+  defensiveAwareness: 84
+  standingTackle: 85
+  slidingTackle: 82
+  jumping: 78
+  stamina: 85
+  strength: 78
+  aggression: 80
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

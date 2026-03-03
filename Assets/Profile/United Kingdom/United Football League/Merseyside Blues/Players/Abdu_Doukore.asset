@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Abdu_Doukore
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Abdu Doukore
+  nationality: 86
+  age: 31
+  heightCm: 184
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 7
+  altPosition1: 8
+  altPosition2: 6
+  roles:
+  - role: 8
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 72
+  positioning: 78
+  finishing: 75
+  shotPower: 80
+  longShots: 78
+  volleys: 70
+  penalties: 65
+  vision: 78
+  crossing: 70
+  freeKickAccuracy: 65
+  shortPassing: 80
+  longPassing: 78
+  curve: 70
+  agility: 70
+  balance: 68
+  reactions: 79
+  ballControl: 78
+  dribbling: 75
+  composure: 78
+  interceptions: 75
+  headingAccuracy: 70
+  defensiveAwareness: 72
+  standingTackle: 70
+  slidingTackle: 65
+  jumping: 75
+  stamina: 90
+  strength: 80
+  aggression: 82
+  gkDiving: 9
+  gkHandling: 12
+  gkKicking: 10
+  gkPositioning: 14
+  gkReflexes: 11

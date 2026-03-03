@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Ben_Fernandis
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Ben Fernandis
+  nationality: 110
+  age: 30
+  heightCm: 179
+  weightKg: 69
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 8
+  altPosition1: 7
+  altPosition2: 11
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 12
+    familiarity: 0
+  acceleration: 77
+  sprintSpeed: 76
+  positioning: 87
+  finishing: 81
+  shotPower: 88
+  longShots: 88
+  volleys: 86
+  penalties: 90
+  vision: 90
+  crossing: 87
+  freeKickAccuracy: 85
+  shortPassing: 88
+  longPassing: 92
+  curve: 89
+  agility: 80
+  balance: 79
+  reactions: 89
+  ballControl: 86
+  dribbling: 83
+  composure: 86
+  interceptions: 66
+  headingAccuracy: 58
+  defensiveAwareness: 69
+  standingTackle: 73
+  slidingTackle: 65
+  jumping: 73
+  stamina: 94
+  strength: 67
+  aggression: 78
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

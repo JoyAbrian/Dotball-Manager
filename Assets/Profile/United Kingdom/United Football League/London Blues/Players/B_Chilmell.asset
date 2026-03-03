@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: B_Chilmell
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: B. Chilmell
+  nationality: 45
+  age: 28
+  heightCm: 178
+  weightKg: 77
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 3
+  altPosition1: 5
+  altPosition2: 10
+  roles:
+  - role: 4
+    familiarity: 2
+  - role: 5
+    familiarity: 1
+  acceleration: 83
+  sprintSpeed: 80
+  positioning: 78
+  finishing: 68
+  shotPower: 75
+  longShots: 70
+  volleys: 60
+  penalties: 65
+  vision: 78
+  crossing: 84
+  freeKickAccuracy: 70
+  shortPassing: 80
+  longPassing: 78
+  curve: 80
+  agility: 75
+  balance: 73
+  reactions: 80
+  ballControl: 80
+  dribbling: 78
+  composure: 78
+  interceptions: 78
+  headingAccuracy: 70
+  defensiveAwareness: 79
+  standingTackle: 81
+  slidingTackle: 79
+  jumping: 72
+  stamina: 85
+  strength: 75
+  aggression: 75
+  gkDiving: 10
+  gkHandling: 15
+  gkKicking: 13
+  gkPositioning: 11
+  gkReflexes: 9

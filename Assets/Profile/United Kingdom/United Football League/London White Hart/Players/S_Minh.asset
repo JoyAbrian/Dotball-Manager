@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: S_Minh
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: S. Minh
+  nationality: 124
+  age: 31
+  heightCm: 183
+  weightKg: 78
+  preferredFoot: 2
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 5
+  skillMoves: 4
+  mainPosition: 12
+  altPosition1: 14
+  altPosition2: 13
+  roles:
+  - role: 12
+    familiarity: 2
+  - role: 13
+    familiarity: 1
+  acceleration: 87
+  sprintSpeed: 89
+  positioning: 90
+  finishing: 89
+  shotPower: 87
+  longShots: 86
+  volleys: 84
+  penalties: 86
+  vision: 84
+  crossing: 83
+  freeKickAccuracy: 76
+  shortPassing: 84
+  longPassing: 78
+  curve: 85
+  agility: 86
+  balance: 83
+  reactions: 89
+  ballControl: 88
+  dribbling: 86
+  composure: 87
+  interceptions: 45
+  headingAccuracy: 70
+  defensiveAwareness: 40
+  standingTackle: 38
+  slidingTackle: 35
+  jumping: 75
+  stamina: 88
+  strength: 70
+  aggression: 65
+  gkDiving: 11
+  gkHandling: 10
+  gkKicking: 12
+  gkPositioning: 13
+  gkReflexes: 14

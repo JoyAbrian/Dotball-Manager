@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Matthew_Josephs
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Matthew Josephs
+  nationality: 125
+  age: 20
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 2
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 11
+  altPosition2: 15
+  roles:
+  - role: 13
+    familiarity: 1
+  - role: 15
+    familiarity: 0
+  acceleration: 78
+  sprintSpeed: 77
+  positioning: 75
+  finishing: 70
+  shotPower: 72
+  longShots: 65
+  volleys: 68
+  penalties: 70
+  vision: 68
+  crossing: 60
+  freeKickAccuracy: 50
+  shortPassing: 70
+  longPassing: 65
+  curve: 65
+  agility: 75
+  balance: 72
+  reactions: 75
+  ballControl: 75
+  dribbling: 72
+  composure: 70
+  interceptions: 30
+  headingAccuracy: 70
+  defensiveAwareness: 35
+  standingTackle: 28
+  slidingTackle: 25
+  jumping: 72
+  stamina: 78
+  strength: 70
+  aggression: 65
+  gkDiving: 8
+  gkHandling: 10
+  gkKicking: 11
+  gkPositioning: 9
+  gkReflexes: 12

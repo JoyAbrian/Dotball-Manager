@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: P_Hojberg
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: P. Hojberg
+  nationality: 40
+  age: 28
+  heightCm: 185
+  weightKg: 84
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 6
+  altPosition1: 7
+  altPosition2: 15
+  roles:
+  - role: 7
+    familiarity: 2
+  - role: 8
+    familiarity: 1
+  acceleration: 60
+  sprintSpeed: 65
+  positioning: 65
+  finishing: 55
+  shotPower: 75
+  longShots: 70
+  volleys: 50
+  penalties: 65
+  vision: 78
+  crossing: 70
+  freeKickAccuracy: 65
+  shortPassing: 84
+  longPassing: 82
+  curve: 68
+  agility: 65
+  balance: 62
+  reactions: 82
+  ballControl: 80
+  dribbling: 70
+  composure: 80
+  interceptions: 86
+  headingAccuracy: 78
+  defensiveAwareness: 87
+  standingTackle: 88
+  slidingTackle: 85
+  jumping: 75
+  stamina: 90
+  strength: 82
+  aggression: 88
+  gkDiving: 15
+  gkHandling: 14
+  gkKicking: 13
+  gkPositioning: 10
+  gkReflexes: 9

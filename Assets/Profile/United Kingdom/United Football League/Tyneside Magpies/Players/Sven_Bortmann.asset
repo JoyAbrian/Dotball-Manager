@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Sven_Bortmann
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Sven Bortmann
+  nationality: 96
+  age: 24
+  heightCm: 195
+  weightKg: 87
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 2
+  - role: 3
+    familiarity: 1
+  acceleration: 68
+  sprintSpeed: 70
+  positioning: 40
+  finishing: 35
+  shotPower: 55
+  longShots: 30
+  volleys: 25
+  penalties: 30
+  vision: 65
+  crossing: 30
+  freeKickAccuracy: 35
+  shortPassing: 75
+  longPassing: 72
+  curve: 30
+  agility: 60
+  balance: 55
+  reactions: 80
+  ballControl: 75
+  dribbling: 65
+  composure: 82
+  interceptions: 86
+  headingAccuracy: 83
+  defensiveAwareness: 86
+  standingTackle: 87
+  slidingTackle: 85
+  jumping: 80
+  stamina: 80
+  strength: 88
+  aggression: 84
+  gkDiving: 12
+  gkHandling: 10
+  gkKicking: 11
+  gkPositioning: 13
+  gkReflexes: 15

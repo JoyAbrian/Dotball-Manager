@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Bukari_Sako
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Bukari Sako
+  nationality: 45
+  age: 22
+  heightCm: 178
+  weightKg: 73
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 11
+  altPosition1: 9
+  altPosition2: 12
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 87
+  sprintSpeed: 85
+  positioning: 85
+  finishing: 82
+  shotPower: 83
+  longShots: 78
+  volleys: 75
+  penalties: 82
+  vision: 83
+  crossing: 84
+  freeKickAccuracy: 78
+  shortPassing: 85
+  longPassing: 80
+  curve: 86
+  agility: 88
+  balance: 85
+  reactions: 87
+  ballControl: 88
+  dribbling: 87
+  composure: 86
+  interceptions: 60
+  headingAccuracy: 55
+  defensiveAwareness: 65
+  standingTackle: 55
+  slidingTackle: 50
+  jumping: 70
+  stamina: 90
+  strength: 70
+  aggression: 75
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

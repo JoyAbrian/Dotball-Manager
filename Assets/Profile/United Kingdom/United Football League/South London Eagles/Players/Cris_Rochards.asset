@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Cris_Rochards
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Cris Rochards
+  nationality: 141
+  age: 24
+  heightCm: 188
+  weightKg: 80
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 2
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 1
+  - role: 4
+    familiarity: 0
+  acceleration: 69
+  sprintSpeed: 73
+  positioning: 45
+  finishing: 30
+  shotPower: 48
+  longShots: 32
+  volleys: 26
+  penalties: 38
+  vision: 58
+  crossing: 40
+  freeKickAccuracy: 28
+  shortPassing: 68
+  longPassing: 67
+  curve: 32
+  agility: 65
+  balance: 62
+  reactions: 72
+  ballControl: 65
+  dribbling: 60
+  composure: 75
+  interceptions: 77
+  headingAccuracy: 76
+  defensiveAwareness: 78
+  standingTackle: 80
+  slidingTackle: 77
+  jumping: 82
+  stamina: 76
+  strength: 79
+  aggression: 77
+  gkDiving: 11
+  gkHandling: 9
+  gkKicking: 10
+  gkPositioning: 12
+  gkReflexes: 11

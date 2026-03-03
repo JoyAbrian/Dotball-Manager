@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: F_Forter
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: F. Forter
+  nationality: 45
+  age: 36
+  heightCm: 201
+  weightKg: 93
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 35
+  sprintSpeed: 38
+  positioning: 10
+  finishing: 7
+  shotPower: 15
+  longShots: 9
+  volleys: 8
+  penalties: 10
+  vision: 50
+  crossing: 10
+  freeKickAccuracy: 12
+  shortPassing: 35
+  longPassing: 38
+  curve: 10
+  agility: 45
+  balance: 40
+  reactions: 78
+  ballControl: 25
+  dribbling: 12
+  composure: 65
+  interceptions: 15
+  headingAccuracy: 15
+  defensiveAwareness: 12
+  standingTackle: 15
+  slidingTackle: 13
+  jumping: 60
+  stamina: 30
+  strength: 80
+  aggression: 25
+  gkDiving: 80
+  gkHandling: 81
+  gkKicking: 79
+  gkPositioning: 82
+  gkReflexes: 80

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Bruno_Guedesman
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Bruno Guedesman
+  nationality: 23
+  age: 26
+  heightCm: 183
+  weightKg: 78
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 6
+  altPosition1: 7
+  altPosition2: 15
+  roles:
+  - role: 7
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  - role: 8
+    familiarity: 0
+  acceleration: 72
+  sprintSpeed: 70
+  positioning: 78
+  finishing: 70
+  shotPower: 79
+  longShots: 75
+  volleys: 65
+  penalties: 70
+  vision: 85
+  crossing: 75
+  freeKickAccuracy: 68
+  shortPassing: 87
+  longPassing: 86
+  curve: 78
+  agility: 75
+  balance: 74
+  reactions: 82
+  ballControl: 84
+  dribbling: 82
+  composure: 86
+  interceptions: 82
+  headingAccuracy: 65
+  defensiveAwareness: 80
+  standingTackle: 82
+  slidingTackle: 78
+  jumping: 70
+  stamina: 88
+  strength: 78
+  aggression: 84
+  gkDiving: 14
+  gkHandling: 12
+  gkKicking: 10
+  gkPositioning: 13
+  gkReflexes: 15

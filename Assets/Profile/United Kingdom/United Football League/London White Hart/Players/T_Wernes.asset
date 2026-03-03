@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: T_Wernes
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: T. Wernes
+  nationality: 52
+  age: 28
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 12
+  altPosition1: 14
+  altPosition2: 15
+  roles:
+  - role: 13
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 90
+  sprintSpeed: 92
+  positioning: 85
+  finishing: 80
+  shotPower: 82
+  longShots: 75
+  volleys: 70
+  penalties: 78
+  vision: 75
+  crossing: 72
+  freeKickAccuracy: 65
+  shortPassing: 75
+  longPassing: 68
+  curve: 70
+  agility: 85
+  balance: 80
+  reactions: 84
+  ballControl: 80
+  dribbling: 78
+  composure: 78
+  interceptions: 38
+  headingAccuracy: 65
+  defensiveAwareness: 40
+  standingTackle: 35
+  slidingTackle: 32
+  jumping: 70
+  stamina: 88
+  strength: 70
+  aggression: 68
+  gkDiving: 14
+  gkHandling: 13
+  gkKicking: 10
+  gkPositioning: 11
+  gkReflexes: 9

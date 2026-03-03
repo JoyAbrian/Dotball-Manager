@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Gabriel_Martine
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Gabriel Martine
+  nationality: 23
+  age: 23
+  heightCm: 178
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 12
+  altPosition1: 11
+  altPosition2: 14
+  roles:
+  - role: 12
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 90
+  sprintSpeed: 91
+  positioning: 82
+  finishing: 80
+  shotPower: 82
+  longShots: 75
+  volleys: 70
+  penalties: 70
+  vision: 78
+  crossing: 75
+  freeKickAccuracy: 65
+  shortPassing: 78
+  longPassing: 70
+  curve: 75
+  agility: 88
+  balance: 85
+  reactions: 85
+  ballControl: 86
+  dribbling: 87
+  composure: 82
+  interceptions: 50
+  headingAccuracy: 55
+  defensiveAwareness: 58
+  standingTackle: 45
+  slidingTackle: 40
+  jumping: 75
+  stamina: 88
+  strength: 70
+  aggression: 75
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

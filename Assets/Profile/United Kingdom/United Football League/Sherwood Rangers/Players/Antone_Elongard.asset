@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Antone_Elongard
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Antone Elongard
+  nationality: 128
+  age: 23
+  heightCm: 178
+  weightKg: 73
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 12
+  altPosition1: 11
+  altPosition2: 14
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 88
+  sprintSpeed: 90
+  positioning: 75
+  finishing: 72
+  shotPower: 75
+  longShots: 68
+  volleys: 60
+  penalties: 65
+  vision: 72
+  crossing: 75
+  freeKickAccuracy: 55
+  shortPassing: 70
+  longPassing: 65
+  curve: 70
+  agility: 85
+  balance: 80
+  reactions: 76
+  ballControl: 78
+  dribbling: 82
+  composure: 74
+  interceptions: 40
+  headingAccuracy: 60
+  defensiveAwareness: 45
+  standingTackle: 38
+  slidingTackle: 32
+  jumping: 70
+  stamina: 80
+  strength: 68
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 13
+  gkPositioning: 7
+  gkReflexes: 12

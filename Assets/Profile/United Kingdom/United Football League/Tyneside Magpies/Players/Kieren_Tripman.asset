@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Kieren_Tripman
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Kieren Tripman
+  nationality: 45
+  age: 33
+  heightCm: 173
+  weightKg: 67
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 4
+  skillMoves: 3
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 15
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 74
+  sprintSpeed: 72
+  positioning: 78
+  finishing: 55
+  shotPower: 72
+  longShots: 70
+  volleys: 50
+  penalties: 80
+  vision: 84
+  crossing: 90
+  freeKickAccuracy: 85
+  shortPassing: 82
+  longPassing: 84
+  curve: 88
+  agility: 75
+  balance: 78
+  reactions: 80
+  ballControl: 78
+  dribbling: 76
+  composure: 83
+  interceptions: 79
+  headingAccuracy: 55
+  defensiveAwareness: 79
+  standingTackle: 80
+  slidingTackle: 76
+  jumping: 70
+  stamina: 85
+  strength: 68
+  aggression: 78
+  gkDiving: 10
+  gkHandling: 13
+  gkKicking: 14
+  gkPositioning: 13
+  gkReflexes: 13

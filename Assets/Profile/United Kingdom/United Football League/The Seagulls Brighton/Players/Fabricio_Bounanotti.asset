@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Fabricio_Bounanotti
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Fabricio Bounanotti
+  nationality: 6
+  age: 19
+  heightCm: 167
+  weightKg: 65
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 8
+  altPosition1: 11
+  altPosition2: 12
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 11
+    familiarity: 1
+  acceleration: 85
+  sprintSpeed: 82
+  positioning: 78
+  finishing: 75
+  shotPower: 78
+  longShots: 75
+  volleys: 70
+  penalties: 68
+  vision: 80
+  crossing: 75
+  freeKickAccuracy: 60
+  shortPassing: 80
+  longPassing: 70
+  curve: 78
+  agility: 88
+  balance: 85
+  reactions: 80
+  ballControl: 83
+  dribbling: 85
+  composure: 78
+  interceptions: 30
+  headingAccuracy: 35
+  defensiveAwareness: 30
+  standingTackle: 28
+  slidingTackle: 25
+  jumping: 55
+  stamina: 80
+  strength: 58
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 14
+  gkPositioning: 12
+  gkReflexes: 7

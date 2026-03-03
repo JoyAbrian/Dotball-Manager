@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Oleksandr_Zhukov
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Oleksandr Zhukov
+  nationality: 139
+  age: 27
+  heightCm: 175
+  weightKg: 64
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 3
+  altPosition1: 7
+  altPosition2: 15
+  roles:
+  - role: 6
+    familiarity: 2
+  - role: 9
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 72
+  positioning: 65
+  finishing: 50
+  shotPower: 70
+  longShots: 65
+  volleys: 50
+  penalties: 60
+  vision: 82
+  crossing: 80
+  freeKickAccuracy: 65
+  shortPassing: 85
+  longPassing: 83
+  curve: 78
+  agility: 75
+  balance: 78
+  reactions: 80
+  ballControl: 84
+  dribbling: 80
+  composure: 82
+  interceptions: 78
+  headingAccuracy: 50
+  defensiveAwareness: 76
+  standingTackle: 75
+  slidingTackle: 72
+  jumping: 65
+  stamina: 88
+  strength: 65
+  aggression: 70
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

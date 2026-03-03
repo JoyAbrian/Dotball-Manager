@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Simon_Mark
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Simon Mark
+  nationality: 45
+  age: 29
+  heightCm: 180
+  weightKg: 75
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 9
+  altPosition1: 11
+  altPosition2: 10
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 10
+    familiarity: 1
+  acceleration: 82
+  sprintSpeed: 80
+  positioning: 78
+  finishing: 75
+  shotPower: 79
+  longShots: 77
+  volleys: 70
+  penalties: 70
+  vision: 75
+  crossing: 83
+  freeKickAccuracy: 70
+  shortPassing: 78
+  longPassing: 70
+  curve: 80
+  agility: 80
+  balance: 78
+  reactions: 82
+  ballControl: 80
+  dribbling: 82
+  composure: 78
+  interceptions: 60
+  headingAccuracy: 55
+  defensiveAwareness: 58
+  standingTackle: 50
+  slidingTackle: 48
+  jumping: 72
+  stamina: 88
+  strength: 70
+  aggression: 70
+  gkDiving: 12
+  gkHandling: 10
+  gkKicking: 15
+  gkPositioning: 9
+  gkReflexes: 11

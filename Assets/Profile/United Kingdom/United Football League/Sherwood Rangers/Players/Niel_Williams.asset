@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Niel_Williams
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Niel Williams
+  nationality: 146
+  age: 24
+  heightCm: 183
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 3
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 80
+  sprintSpeed: 83
+  positioning: 70
+  finishing: 55
+  shotPower: 70
+  longShots: 65
+  volleys: 50
+  penalties: 60
+  vision: 70
+  crossing: 78
+  freeKickAccuracy: 60
+  shortPassing: 72
+  longPassing: 70
+  curve: 70
+  agility: 75
+  balance: 72
+  reactions: 75
+  ballControl: 70
+  dribbling: 68
+  composure: 70
+  interceptions: 70
+  headingAccuracy: 60
+  defensiveAwareness: 72
+  standingTackle: 75
+  slidingTackle: 73
+  jumping: 72
+  stamina: 82
+  strength: 70
+  aggression: 75
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 13
+  gkPositioning: 9
+  gkReflexes: 12

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Moussa_Niankate
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Moussa Niankate
+  nationality: 117
+  age: 29
+  heightCm: 184
+  weightKg: 75
+  preferredFoot: 1
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 1
+  altPosition1: 3
+  altPosition2: 15
+  roles:
+  - role: 2
+    familiarity: 2
+  - role: 3
+    familiarity: 0
+  acceleration: 68
+  sprintSpeed: 72
+  positioning: 40
+  finishing: 32
+  shotPower: 52
+  longShots: 35
+  volleys: 28
+  penalties: 38
+  vision: 55
+  crossing: 40
+  freeKickAccuracy: 30
+  shortPassing: 70
+  longPassing: 68
+  curve: 35
+  agility: 60
+  balance: 58
+  reactions: 76
+  ballControl: 68
+  dribbling: 60
+  composure: 74
+  interceptions: 80
+  headingAccuracy: 79
+  defensiveAwareness: 81
+  standingTackle: 83
+  slidingTackle: 80
+  jumping: 82
+  stamina: 75
+  strength: 80
+  aggression: 78
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 13
+  gkPositioning: 9
+  gkReflexes: 12

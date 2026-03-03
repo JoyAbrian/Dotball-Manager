@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Simon_Carson
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Simon Carson
+  nationality: 45
+  age: 40
+  heightCm: 190
+  weightKg: 88
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 0
+  acceleration: 40
+  sprintSpeed: 35
+  positioning: 15
+  finishing: 10
+  shotPower: 30
+  longShots: 10
+  volleys: 8
+  penalties: 10
+  vision: 50
+  crossing: 10
+  freeKickAccuracy: 8
+  shortPassing: 50
+  longPassing: 48
+  curve: 10
+  agility: 40
+  balance: 35
+  reactions: 78
+  ballControl: 25
+  dribbling: 10
+  composure: 60
+  interceptions: 15
+  headingAccuracy: 10
+  defensiveAwareness: 15
+  standingTackle: 15
+  slidingTackle: 10
+  jumping: 50
+  stamina: 30
+  strength: 65
+  aggression: 25
+  gkDiving: 75
+  gkHandling: 78
+  gkKicking: 70
+  gkPositioning: 75
+  gkReflexes: 78

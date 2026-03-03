@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Timothe_Permell
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Timothe Permell
+  nationality: 49
+  age: 22
+  heightCm: 178
+  weightKg: 75
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 1
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 78
+  sprintSpeed: 76
+  positioning: 60
+  finishing: 40
+  shotPower: 50
+  longShots: 35
+  volleys: 30
+  penalties: 38
+  vision: 58
+  crossing: 65
+  freeKickAccuracy: 45
+  shortPassing: 65
+  longPassing: 60
+  curve: 55
+  agility: 72
+  balance: 70
+  reactions: 68
+  ballControl: 66
+  dribbling: 62
+  composure: 64
+  interceptions: 68
+  headingAccuracy: 60
+  defensiveAwareness: 69
+  standingTackle: 70
+  slidingTackle: 66
+  jumping: 70
+  stamina: 78
+  strength: 68
+  aggression: 70
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 11
+  gkPositioning: 13
+  gkReflexes: 14

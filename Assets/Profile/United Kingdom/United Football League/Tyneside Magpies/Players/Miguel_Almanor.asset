@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Miguel_Almanor
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Miguel Almanor
+  nationality: 106
+  age: 30
+  heightCm: 175
+  weightKg: 70
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 4
+  mainPosition: 11
+  altPosition1: 9
+  altPosition2: 12
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 88
+  sprintSpeed: 87
+  positioning: 82
+  finishing: 78
+  shotPower: 79
+  longShots: 75
+  volleys: 70
+  penalties: 70
+  vision: 78
+  crossing: 75
+  freeKickAccuracy: 65
+  shortPassing: 76
+  longPassing: 70
+  curve: 75
+  agility: 86
+  balance: 84
+  reactions: 80
+  ballControl: 81
+  dribbling: 83
+  composure: 78
+  interceptions: 40
+  headingAccuracy: 50
+  defensiveAwareness: 40
+  standingTackle: 35
+  slidingTackle: 30
+  jumping: 70
+  stamina: 85
+  strength: 65
+  aggression: 70
+  gkDiving: 12
+  gkHandling: 10
+  gkKicking: 14
+  gkPositioning: 11
+  gkReflexes: 13

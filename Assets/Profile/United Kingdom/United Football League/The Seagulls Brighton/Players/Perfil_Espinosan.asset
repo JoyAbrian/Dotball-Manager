@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Perfil_Espinosan
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Perfil Espinosan
+  nationality: 42
+  age: 26
+  heightCm: 175
+  weightKg: 73
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 3
+  altPosition1: 5
+  altPosition2: 15
+  roles:
+  - role: 4
+    familiarity: 2
+  - role: 5
+    familiarity: 1
+  acceleration: 87
+  sprintSpeed: 86
+  positioning: 75
+  finishing: 60
+  shotPower: 70
+  longShots: 65
+  volleys: 50
+  penalties: 58
+  vision: 70
+  crossing: 82
+  freeKickAccuracy: 50
+  shortPassing: 78
+  longPassing: 72
+  curve: 78
+  agility: 85
+  balance: 82
+  reactions: 80
+  ballControl: 80
+  dribbling: 82
+  composure: 76
+  interceptions: 80
+  headingAccuracy: 60
+  defensiveAwareness: 78
+  standingTackle: 82
+  slidingTackle: 80
+  jumping: 78
+  stamina: 90
+  strength: 75
+  aggression: 80
+  gkDiving: 13
+  gkHandling: 9
+  gkKicking: 10
+  gkPositioning: 12
+  gkReflexes: 7

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Jacob_Murfey
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Jacob Murfey
+  nationality: 45
+  age: 29
+  heightCm: 178
+  weightKg: 70
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 11
+  altPosition1: 9
+  altPosition2: 12
+  roles:
+  - role: 11
+    familiarity: 2
+  - role: 10
+    familiarity: 0
+  acceleration: 83
+  sprintSpeed: 82
+  positioning: 75
+  finishing: 70
+  shotPower: 72
+  longShots: 68
+  volleys: 60
+  penalties: 65
+  vision: 72
+  crossing: 79
+  freeKickAccuracy: 60
+  shortPassing: 75
+  longPassing: 68
+  curve: 75
+  agility: 82
+  balance: 80
+  reactions: 78
+  ballControl: 78
+  dribbling: 80
+  composure: 76
+  interceptions: 70
+  headingAccuracy: 55
+  defensiveAwareness: 70
+  standingTackle: 70
+  slidingTackle: 65
+  jumping: 70
+  stamina: 82
+  strength: 65
+  aggression: 72
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 14
+  gkPositioning: 11
+  gkReflexes: 13

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: D_Udogi
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: D. Udogi
+  nationality: 67
+  age: 21
+  heightCm: 187
+  weightKg: 73
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 3
+  altPosition1: 5
+  altPosition2: 15
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 85
+  sprintSpeed: 86
+  positioning: 68
+  finishing: 50
+  shotPower: 70
+  longShots: 55
+  volleys: 45
+  penalties: 50
+  vision: 70
+  crossing: 78
+  freeKickAccuracy: 60
+  shortPassing: 78
+  longPassing: 75
+  curve: 70
+  agility: 80
+  balance: 78
+  reactions: 80
+  ballControl: 80
+  dribbling: 75
+  composure: 78
+  interceptions: 75
+  headingAccuracy: 70
+  defensiveAwareness: 78
+  standingTackle: 80
+  slidingTackle: 79
+  jumping: 82
+  stamina: 88
+  strength: 75
+  aggression: 80
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 13
+  gkReflexes: 14

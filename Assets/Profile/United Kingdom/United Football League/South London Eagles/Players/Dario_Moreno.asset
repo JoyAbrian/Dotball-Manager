@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Dario_Moreno
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Dario Moreno
+  nationality: 33
+  age: 28
+  heightCm: 178
+  weightKg: 71
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 15
+  roles:
+  - role: 5
+    familiarity: 2
+  acceleration: 77
+  sprintSpeed: 79
+  positioning: 65
+  finishing: 50
+  shotPower: 60
+  longShots: 55
+  volleys: 45
+  penalties: 50
+  vision: 68
+  crossing: 72
+  freeKickAccuracy: 45
+  shortPassing: 70
+  longPassing: 68
+  curve: 65
+  agility: 72
+  balance: 70
+  reactions: 78
+  ballControl: 70
+  dribbling: 68
+  composure: 75
+  interceptions: 76
+  headingAccuracy: 65
+  defensiveAwareness: 77
+  standingTackle: 79
+  slidingTackle: 78
+  jumping: 75
+  stamina: 88
+  strength: 70
+  aggression: 82
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 11
+  gkPositioning: 9
+  gkReflexes: 13

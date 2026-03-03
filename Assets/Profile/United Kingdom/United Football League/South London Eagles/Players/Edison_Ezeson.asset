@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Edison_Ezeson
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Edison Ezeson
+  nationality: 45
+  age: 26
+  heightCm: 173
+  weightKg: 69
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 5
+  mainPosition: 8
+  altPosition1: 12
+  altPosition2: 11
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 12
+    familiarity: 1
+  acceleration: 85
+  sprintSpeed: 82
+  positioning: 80
+  finishing: 78
+  shotPower: 82
+  longShots: 80
+  volleys: 75
+  penalties: 70
+  vision: 85
+  crossing: 78
+  freeKickAccuracy: 75
+  shortPassing: 84
+  longPassing: 80
+  curve: 82
+  agility: 88
+  balance: 85
+  reactions: 82
+  ballControl: 87
+  dribbling: 88
+  composure: 85
+  interceptions: 50
+  headingAccuracy: 45
+  defensiveAwareness: 48
+  standingTackle: 40
+  slidingTackle: 35
+  jumping: 65
+  stamina: 85
+  strength: 60
+  aggression: 55
+  gkDiving: 10
+  gkHandling: 8
+  gkKicking: 9
+  gkPositioning: 11
+  gkReflexes: 13

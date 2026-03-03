@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: "Nu\xF1o_Tavaros"
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: "Nu\xF1o Tavaros"
+  nationality: 110
+  age: 25
+  heightCm: 185
+  weightKg: 75
+  preferredFoot: 1
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 3
+  altPosition1: 5
+  altPosition2: 2
+  roles:
+  - role: 5
+    familiarity: 2
+  - role: 4
+    familiarity: 1
+  acceleration: 78
+  sprintSpeed: 82
+  positioning: 65
+  finishing: 50
+  shotPower: 70
+  longShots: 60
+  volleys: 45
+  penalties: 55
+  vision: 68
+  crossing: 75
+  freeKickAccuracy: 55
+  shortPassing: 72
+  longPassing: 70
+  curve: 65
+  agility: 70
+  balance: 68
+  reactions: 74
+  ballControl: 70
+  dribbling: 68
+  composure: 69
+  interceptions: 72
+  headingAccuracy: 65
+  defensiveAwareness: 70
+  standingTackle: 76
+  slidingTackle: 75
+  jumping: 75
+  stamina: 80
+  strength: 75
+  aggression: 72
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 14
+  gkPositioning: 8
+  gkReflexes: 13

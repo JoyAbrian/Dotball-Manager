@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Martin_Dubrosky
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Martin Dubrosky
+  nationality: 120
+  age: 35
+  heightCm: 190
+  weightKg: 84
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 2
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  acceleration: 45
+  sprintSpeed: 42
+  positioning: 10
+  finishing: 10
+  shotPower: 15
+  longShots: 10
+  volleys: 9
+  penalties: 12
+  vision: 58
+  crossing: 10
+  freeKickAccuracy: 12
+  shortPassing: 28
+  longPassing: 28
+  curve: 10
+  agility: 52
+  balance: 48
+  reactions: 79
+  ballControl: 23
+  dribbling: 17
+  composure: 75
+  interceptions: 20
+  headingAccuracy: 15
+  defensiveAwareness: 10
+  standingTackle: 10
+  slidingTackle: 10
+  jumping: 58
+  stamina: 38
+  strength: 68
+  aggression: 28
+  gkDiving: 79
+  gkHandling: 78
+  gkKicking: 75
+  gkPositioning: 79
+  gkReflexes: 81

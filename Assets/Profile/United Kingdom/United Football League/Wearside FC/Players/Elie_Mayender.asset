@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Elie_Mayender
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Elie Mayender
+  nationality: 125
+  age: 19
+  heightCm: 176
+  weightKg: 70
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 0
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 12
+  altPosition2: 11
+  roles:
+  - role: 13
+    familiarity: 1
+  - role: 12
+    familiarity: 0
+  acceleration: 85
+  sprintSpeed: 83
+  positioning: 68
+  finishing: 65
+  shotPower: 68
+  longShots: 60
+  volleys: 62
+  penalties: 60
+  vision: 58
+  crossing: 50
+  freeKickAccuracy: 45
+  shortPassing: 60
+  longPassing: 55
+  curve: 50
+  agility: 80
+  balance: 78
+  reactions: 68
+  ballControl: 68
+  dribbling: 70
+  composure: 65
+  interceptions: 25
+  headingAccuracy: 50
+  defensiveAwareness: 20
+  standingTackle: 22
+  slidingTackle: 18
+  jumping: 70
+  stamina: 75
+  strength: 60
+  aggression: 60
+  gkDiving: 10
+  gkHandling: 12
+  gkKicking: 11
+  gkPositioning: 13
+  gkReflexes: 14

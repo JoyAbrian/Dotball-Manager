@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Kris_Riggan
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Kris Riggan
+  nationality: 45
+  age: 17
+  heightCm: 173
+  weightKg: 68
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 7
+  altPosition1: 8
+  altPosition2: 9
+  roles:
+  - role: 9
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 68
+  positioning: 65
+  finishing: 50
+  shotPower: 60
+  longShots: 55
+  volleys: 45
+  penalties: 50
+  vision: 70
+  crossing: 60
+  freeKickAccuracy: 55
+  shortPassing: 72
+  longPassing: 68
+  curve: 60
+  agility: 72
+  balance: 70
+  reactions: 68
+  ballControl: 70
+  dribbling: 68
+  composure: 68
+  interceptions: 60
+  headingAccuracy: 45
+  defensiveAwareness: 60
+  standingTackle: 62
+  slidingTackle: 58
+  jumping: 60
+  stamina: 75
+  strength: 60
+  aggression: 65
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

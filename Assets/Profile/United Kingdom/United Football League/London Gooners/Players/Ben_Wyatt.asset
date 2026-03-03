@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Ben_Wyatt
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Ben Wyatt
+  nationality: 45
+  age: 26
+  heightCm: 186
+  weightKg: 78
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 2
+  altPosition1: 1
+  altPosition2: 15
+  roles:
+  - role: 4
+    familiarity: 2
+  - role: 3
+    familiarity: 1
+  acceleration: 76
+  sprintSpeed: 78
+  positioning: 70
+  finishing: 60
+  shotPower: 65
+  longShots: 55
+  volleys: 45
+  penalties: 40
+  vision: 70
+  crossing: 75
+  freeKickAccuracy: 40
+  shortPassing: 78
+  longPassing: 72
+  curve: 60
+  agility: 72
+  balance: 70
+  reactions: 83
+  ballControl: 77
+  dribbling: 75
+  composure: 81
+  interceptions: 83
+  headingAccuracy: 70
+  defensiveAwareness: 85
+  standingTackle: 84
+  slidingTackle: 81
+  jumping: 75
+  stamina: 88
+  strength: 78
+  aggression: 75
+  gkDiving: 12
+  gkHandling: 14
+  gkKicking: 15
+  gkPositioning: 8
+  gkReflexes: 14

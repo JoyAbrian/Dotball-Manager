@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Norberto_Gomes
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Norberto Gomes
+  nationality: 110
+  age: 26
+  heightCm: 194
+  weightKg: 88
+  preferredFoot: 0
+  attackingWorkRate: 2
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 14
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 15
+    familiarity: 2
+  - role: 13
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 75
+  positioning: 80
+  finishing: 81
+  shotPower: 84
+  longShots: 68
+  volleys: 75
+  penalties: 70
+  vision: 60
+  crossing: 50
+  freeKickAccuracy: 45
+  shortPassing: 65
+  longPassing: 50
+  curve: 55
+  agility: 65
+  balance: 58
+  reactions: 78
+  ballControl: 75
+  dribbling: 70
+  composure: 75
+  interceptions: 30
+  headingAccuracy: 85
+  defensiveAwareness: 30
+  standingTackle: 25
+  slidingTackle: 20
+  jumping: 85
+  stamina: 78
+  strength: 90
+  aggression: 75
+  gkDiving: 14
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 8
+  gkReflexes: 15

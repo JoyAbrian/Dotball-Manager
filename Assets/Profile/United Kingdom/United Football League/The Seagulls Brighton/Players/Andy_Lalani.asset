@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Andy_Lalani
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Andy Lalani
+  nationality: 45
+  age: 36
+  heightCm: 172
+  weightKg: 73
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 4
+  skillMoves: 4
+  mainPosition: 7
+  altPosition1: 8
+  altPosition2: 15
+  roles:
+  - role: 9
+    familiarity: 2
+  - role: 8
+    familiarity: 1
+  acceleration: 55
+  sprintSpeed: 50
+  positioning: 75
+  finishing: 70
+  shotPower: 75
+  longShots: 72
+  volleys: 70
+  penalties: 68
+  vision: 84
+  crossing: 75
+  freeKickAccuracy: 70
+  shortPassing: 85
+  longPassing: 80
+  curve: 78
+  agility: 70
+  balance: 75
+  reactions: 80
+  ballControl: 82
+  dribbling: 78
+  composure: 85
+  interceptions: 70
+  headingAccuracy: 45
+  defensiveAwareness: 68
+  standingTackle: 65
+  slidingTackle: 60
+  jumping: 60
+  stamina: 68
+  strength: 65
+  aggression: 70
+  gkDiving: 13
+  gkHandling: 8
+  gkKicking: 12
+  gkPositioning: 10
+  gkReflexes: 9

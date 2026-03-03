@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Gonzalo_Monteles
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Gonzalo Monteles
+  nationality: 6
+  age: 28
+  heightCm: 175
+  weightKg: 71
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 2
+  mainPosition: 2
+  altPosition1: 4
+  altPosition2: 15
+  roles:
+  - role: 4
+    familiarity: 2
+  acceleration: 70
+  sprintSpeed: 74
+  positioning: 62
+  finishing: 48
+  shotPower: 65
+  longShots: 55
+  volleys: 40
+  penalties: 80
+  vision: 68
+  crossing: 73
+  freeKickAccuracy: 55
+  shortPassing: 70
+  longPassing: 68
+  curve: 62
+  agility: 69
+  balance: 70
+  reactions: 75
+  ballControl: 69
+  dribbling: 66
+  composure: 72
+  interceptions: 73
+  headingAccuracy: 60
+  defensiveAwareness: 75
+  standingTackle: 78
+  slidingTackle: 76
+  jumping: 70
+  stamina: 78
+  strength: 68
+  aggression: 75
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 13
+  gkPositioning: 9
+  gkReflexes: 12

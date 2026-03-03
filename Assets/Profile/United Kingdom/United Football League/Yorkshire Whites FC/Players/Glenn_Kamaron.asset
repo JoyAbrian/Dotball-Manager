@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Glenn_Kamaron
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Glenn Kamaron
+  nationality: 48
+  age: 29
+  heightCm: 180
+  weightKg: 70
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 7
+  altPosition1: 6
+  altPosition2: 15
+  roles:
+  - role: 8
+    familiarity: 2
+  - role: 7
+    familiarity: 1
+  acceleration: 70
+  sprintSpeed: 72
+  positioning: 68
+  finishing: 58
+  shotPower: 70
+  longShots: 65
+  volleys: 50
+  penalties: 60
+  vision: 78
+  crossing: 65
+  freeKickAccuracy: 55
+  shortPassing: 82
+  longPassing: 80
+  curve: 68
+  agility: 75
+  balance: 72
+  reactions: 78
+  ballControl: 80
+  dribbling: 75
+  composure: 79
+  interceptions: 80
+  headingAccuracy: 65
+  defensiveAwareness: 81
+  standingTackle: 82
+  slidingTackle: 78
+  jumping: 70
+  stamina: 88
+  strength: 72
+  aggression: 80
+  gkDiving: 9
+  gkHandling: 11
+  gkKicking: 12
+  gkPositioning: 10
+  gkReflexes: 13

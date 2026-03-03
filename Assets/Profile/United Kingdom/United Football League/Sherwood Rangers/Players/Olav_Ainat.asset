@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: Olav_Ainat
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: Olav Ainat
+  nationality: 99
+  age: 28
+  heightCm: 184
+  weightKg: 82
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 2
+  weakFoot: 3
+  skillMoves: 3
+  mainPosition: 2
+  altPosition1: 3
+  altPosition2: 4
+  roles:
+  - role: 4
+    familiarity: 2
+  - role: 5
+    familiarity: 1
+  acceleration: 72
+  sprintSpeed: 76
+  positioning: 60
+  finishing: 45
+  shotPower: 60
+  longShots: 50
+  volleys: 40
+  penalties: 50
+  vision: 65
+  crossing: 70
+  freeKickAccuracy: 50
+  shortPassing: 68
+  longPassing: 65
+  curve: 60
+  agility: 70
+  balance: 68
+  reactions: 72
+  ballControl: 68
+  dribbling: 67
+  composure: 70
+  interceptions: 70
+  headingAccuracy: 65
+  defensiveAwareness: 72
+  standingTackle: 74
+  slidingTackle: 72
+  jumping: 75
+  stamina: 78
+  strength: 78
+  aggression: 72
+  gkDiving: 10
+  gkHandling: 11
+  gkKicking: 13
+  gkPositioning: 9
+  gkReflexes: 12

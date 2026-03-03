@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd5fd1aba631de459167fea7517efb0, type: 3}
+  m_Name: G_Vicari
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerProfile
+  playerName: G. Vicari
+  nationality: 67
+  age: 28
+  heightCm: 194
+  weightKg: 83
+  preferredFoot: 0
+  attackingWorkRate: 1
+  defendingWorkRate: 1
+  weakFoot: 3
+  skillMoves: 1
+  mainPosition: 0
+  altPosition1: 15
+  altPosition2: 15
+  roles:
+  - role: 0
+    familiarity: 2
+  - role: 1
+    familiarity: 1
+  acceleration: 48
+  sprintSpeed: 52
+  positioning: 15
+  finishing: 10
+  shotPower: 20
+  longShots: 12
+  volleys: 11
+  penalties: 13
+  vision: 60
+  crossing: 13
+  freeKickAccuracy: 14
+  shortPassing: 40
+  longPassing: 42
+  curve: 14
+  agility: 55
+  balance: 52
+  reactions: 85
+  ballControl: 28
+  dribbling: 15
+  composure: 68
+  interceptions: 20
+  headingAccuracy: 18
+  defensiveAwareness: 15
+  standingTackle: 19
+  slidingTackle: 16
+  jumping: 70
+  stamina: 35
+  strength: 75
+  aggression: 30
+  gkDiving: 87
+  gkHandling: 84
+  gkKicking: 82
+  gkPositioning: 85
+  gkReflexes: 88
