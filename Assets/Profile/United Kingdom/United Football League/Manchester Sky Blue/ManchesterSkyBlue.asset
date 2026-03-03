@@ -21,6 +21,7 @@ MonoBehaviour:
     away: {r: 1, g: 1, b: 1, a: 0}
     third: {r: 0.10980392, g: 0.10980392, b: 0.10980392, a: 0}
     goalkeeper: {r: 1, g: 0.54901963, b: 0, a: 0}
+  playingStyle: 7
   buildUpPlay: 1
   defensiveApproach: 1
   defensiveLineHeight: 85

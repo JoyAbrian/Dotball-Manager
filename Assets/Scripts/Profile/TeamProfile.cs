@@ -1,9 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public enum BuildUpPlay { Balanced, ShortPassing, DirectPassing, CounterAttack }
-public enum DefensiveApproach { Balanced, HighPress, DeepBlock }
-
 [System.Serializable]
 public class JerseyColors
 {
@@ -26,6 +23,7 @@ public class TeamProfile : ScriptableObject
     public JerseyColors jerseyColors;
 
     [Header("--- TEAM TACTICS ---")]
+    public FormationType playingStyle;
     public BuildUpPlay buildUpPlay;
     public DefensiveApproach defensiveApproach;
     [Range(1, 100)] public int defensiveLineHeight;
