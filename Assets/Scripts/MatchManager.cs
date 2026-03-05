@@ -49,11 +49,15 @@ public class MatchManager : MonoBehaviour
             {
                 if (i == 0)
                 {
-                    sr.color = team.jerseyColors.goalkeeper;
+                    Color gkColor = team.jerseyColors.goalkeeper;
+                    gkColor.a = 1f;
+                    sr.color = gkColor;
                 }
                 else
                 {
-                    sr.color = isHome ? team.jerseyColors.home : team.jerseyColors.away;
+                    Color playerColor = isHome ? team.jerseyColors.home : team.jerseyColors.away;
+                    playerColor.a = 1f;
+                    sr.color = playerColor;
                 }
             }
         }

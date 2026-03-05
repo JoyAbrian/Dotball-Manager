@@ -709,7 +709,8 @@ MonoBehaviour:
   ball: {fileID: 2001162031307634940, guid: 8f81040f39776f74c8c09d773303be9b, type: 3}
   homeTeam: {fileID: 11400000, guid: cc1941d238d0f4b4bb08e00ce87f8737, type: 2}
   awayTeam: {fileID: 11400000, guid: cc1941d238d0f4b4bb08e00ce87f8737, type: 2}
-  currentPossession: 0
+  currentPossession: 1
+  currentPhase: 1
   pitchLength: 15
   pitchWidth: 10
 --- !u!4 &1710609404

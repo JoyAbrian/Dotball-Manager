@@ -11,7 +11,10 @@ public class MatchDirector : MonoBehaviour
     public TeamProfile awayTeam;
 
     public enum Possession { Neutral, Home, Away }
-    public Possession currentPossession = Possession.Neutral;
+    public Possession currentPossession = Possession.Home;
+
+    public enum MatchPhase { PreMatch, KickOff, OpenPlay, GoalScored }
+    public MatchPhase currentPhase = MatchPhase.KickOff;
 
     [Header("Pitch Dimensions")]
     public float pitchLength = 20f;
@@ -30,23 +33,55 @@ public class MatchDirector : MonoBehaviour
     private void Update()
     {
         // UpdatePossessionState(); 
+
+        if (Input.GetKeyDown(KeyCode.Space) && currentPhase == MatchPhase.KickOff)
+        {
+            Debug.Log("PRRIIIITTT! Kick-Off Dimulai!");
+            currentPhase = MatchPhase.OpenPlay;
+            currentPossession = Possession.Home;
+        }
     }
 
     public Vector2 GetBaseCoordinate(bool isHomeTeam, int playerIndex)
     {
         FormationType teamFormation = isHomeTeam ? homeTeam.playingStyle : awayTeam.playingStyle;
-
         Vector2[] coords = formationCoordinates[teamFormation];
         Vector2 rawPos = coords[playerIndex];
+
+        if (currentPhase == MatchPhase.KickOff)
+        {
+            bool isTakingKickOff = (isHomeTeam && currentPossession == Possession.Home) ||
+                                   (!isHomeTeam && currentPossession == Possession.Away);
+
+            if (isTakingKickOff)
+            {
+                if (rawPos.x >= 0.3f && Mathf.Abs(rawPos.y) <= 0.25f)
+                {
+                    if (rawPos.y >= 0f) rawPos = new Vector2(0f, 0f);
+                    else rawPos = new Vector2(-0.05f, 0f);
+                }
+                else
+                {
+                    rawPos.x = Mathf.Min(rawPos.x, -0.05f);
+                }
+            }
+            else
+            {
+                rawPos.x = Mathf.Min(rawPos.x, -0.15f);
+            }
+        }
 
         float targetX = isHomeTeam ? rawPos.x * (pitchLength / 2) : -rawPos.x * (pitchLength / 2);
         float targetY = rawPos.y * (pitchWidth / 2);
 
-        if (isHomeTeam && currentPossession == Possession.Home) targetX += 10f;
-        else if (!isHomeTeam && currentPossession == Possession.Away) targetX -= 10f;
+        if (currentPhase == MatchPhase.OpenPlay)
+        {
+            if (isHomeTeam && currentPossession == Possession.Home) targetX += 10f;
+            else if (!isHomeTeam && currentPossession == Possession.Away) targetX -= 10f;
 
-        if (isHomeTeam && currentPossession == Possession.Away) targetX -= 15f;
-        else if (!isHomeTeam && currentPossession == Possession.Home) targetX += 15f;
+            if (isHomeTeam && currentPossession == Possession.Away) targetX -= 15f;
+            else if (!isHomeTeam && currentPossession == Possession.Home) targetX += 15f;
+        }
 
         return new Vector2(targetX, targetY);
     }
@@ -54,10 +89,6 @@ public class MatchDirector : MonoBehaviour
     private void InitializeFormations()
     {
         formationCoordinates = new Dictionary<FormationType, Vector2[]>();
-
-        // ==========================================
-        // 1. 4 Defenders Formations
-        // ==========================================
 
         formationCoordinates.Add(FormationType.F_4_4_2_Flat, new Vector2[11] {
             new Vector2(-0.9f, 0f),    // 0: GK
